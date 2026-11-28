@@ -114,15 +114,30 @@ body { min-height: 100vh; }
 @media(max-width:850px){.md-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.md-summary{padding:14px}.md-summary-grid,.md-pathway-grid,.md-summary-notes{grid-template-columns:1fr}.md-detection-stats li{flex:1 1 42%}}
 </style>
+<style>
+.record-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.record-tab-button{appearance:none;border:1px solid #b8d4e6;border-radius:9px;background:#f5faff;color:var(--ink);font:700 13px system-ui,sans-serif;padding:10px 14px;cursor:pointer}
+.record-tab-button[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.record-tab-button:focus-visible{outline:3px solid #76b7de;outline-offset:2px}
+.record-tabpanel[hidden]{display:none!important}
+#measurementPanel .explorer-layout{grid-template-columns:minmax(0,1fr)}
+.measurement-panel-title{font-size:18px;margin:8px 0 4px;color:var(--ink)}
+@media(max-width:620px){.record-tabs{display:grid;grid-template-columns:1fr}.record-tab-button{text-align:left}}
+</style>
+<style>
+.compare-float{position:fixed;right:22px;bottom:22px;z-index:9998;border:0;border-radius:999px;background:#155d8c;color:#fff;font:700 14px/1.2 system-ui,sans-serif;padding:13px 18px;box-shadow:0 8px 24px #12385638;cursor:pointer}
+.compare-float:hover{background:#0b6ea8}.compare-float:focus-visible,.compare-dialog button:focus-visible{outline:3px solid #f2bd4c;outline-offset:3px}
+.compare-backdrop{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:#102c40a8}
+.compare-float[hidden],.compare-backdrop[hidden]{display:none!important}
+.compare-dialog{width:min(960px,100%);max-height:min(88vh,780px);overflow:auto;background:#fff;border:1px solid #c9deec;border-radius:16px;box-shadow:0 20px 60px #102c4055;padding:20px}
+.compare-dialog-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:12px}.compare-dialog-head h2{margin:0;color:#17364c;font-size:21px}.compare-dialog-head p{margin:4px 0;color:#536f82;font-size:13px}.compare-dialog-close{flex:0 0 auto;border:1px solid #b7cedd;border-radius:8px;background:#f5faff;color:#17364c;font:600 13px system-ui,sans-serif;padding:8px 11px;cursor:pointer}
+#selectedComparison{overflow-x:auto}#selectedComparison>p:first-child{padding:10px 12px;background:#edf6fb;border:1px solid #c9deec;border-radius:9px;color:#17364c;font-size:13px}#selectedComparison table{min-width:650px}
+@media(max-width:620px){.compare-float{right:14px;bottom:14px;font-size:13px;padding:12px 15px}.compare-dialog{padding:15px;border-radius:12px;max-height:90vh}.compare-dialog-head h2{font-size:18px}}
+</style>
 </head>
 <body>
   <main class="shell">
-    <header class="topline">
-      <div class="brand"><div class="mark" aria-hidden="true">≈</div><div>Microplastics Water Data Analyzer<small>Research lookup · prototype</small></div></div>
-      <span class="private">Private draft</span>
-    </header>
     <section class="hero" aria-labelledby="title">
-      <div class="eyebrow">Search reported measurements</div>
       <h1 id="title">Explore microplastics studies in North Carolina.</h1>
       <p>Choose a river or water body and a sampling site or study scope in North Carolina. Review historical measurements, study methods, research gaps and source links. Shared-watershed records retain their original geographic scope.</p>
     </section>
@@ -149,7 +164,12 @@ body { min-height: 100vh; }
 </div>
 
 <section class="explorer" aria-labelledby="explorerTitle">
-      <h2 id="explorerTitle">Find study records</h2>
+      <h2 id="explorerTitle">North Carolina study records</h2>
+      <div class="record-tabs" role="tablist" aria-label="North Carolina record sections">
+        <button id="findRecordsTab" class="record-tab-button" type="button" role="tab" aria-selected="true" aria-controls="recordFinderPanel" tabindex="0">Find study records</button>
+        <button id="measurementsTab" class="record-tab-button" type="button" role="tab" aria-selected="false" aria-controls="measurementPanel" tabindex="-1">Concentrations and surface abundance</button>
+      </div>
+      <div id="recordFinderPanel" class="record-tabpanel" role="tabpanel" aria-labelledby="findRecordsTab">
       <p class="explorer-intro">Filter concentration records and other study details by state, water body, sampling year, sample type, result type and evidence source. Years refer to sampling years; when a source summary gives only a publication year, the sampling year is shown as not stated.</p>
       <p class="metadata-legend"><b>Metadata coverage:</b> Detailed (6–8 of 8 fields), Partial (3–5), or Limited (0–2). The badge counts documented sampling period, sample type, unit, method, particle size, identification, quality checks, and a source link. It describes information recorded in this app; it does not rate study quality or establish that two results are comparable. Check the study details before comparing.</p>
       <form class="searchbox" id="searchForm" role="search">
@@ -167,13 +187,6 @@ body { min-height: 100vh; }
       <p class="explorer-intro" id="stateNotice" aria-live="polite">Select Maryland to browse its available study water bodies. Other states will be added one at a time.</p>
       <p class="explorer-intro" id="ncSource" hidden>North Carolina river list: <a href="https://www.deq.nc.gov/mitigation-services/publicfolder/library/meetings/interbasin-transfer/download" target="_blank" rel="noopener">NC Department of Environmental Quality basin and sub-basin map</a>. This is a starting list, not every river in the state.</p>
 
-      <div class="explorer-layout">
-
-        <div class="record-results">
-          <div class="record-toolbar"><span id="recordCount" class="record-count" aria-live="polite"></span><label class="select-visible"><input id="selectVisible" type="checkbox"> Select visible records</label><button id="downloadCsv" class="download-button secondary-download" type="button">Download filtered CSV</button><button id="downloadSelectedCsv" class="download-button" type="button" disabled>Download selected CSV</button><button id="downloadSelectedRis" class="download-button" type="button" disabled>Export selected RIS</button></div><div id="selectionStatus" class="selection-status" aria-live="polite"></div>
-          <div id="recordList" class="record-list" aria-live="polite"></div>
-        </div>
-      </div>
       <details class="refine-filters" id="studyMapPanel"><summary>Optional map: Maryland study water bodies</summary>        <aside class="map-card" aria-labelledby="mapTitle">
           <h3 id="mapTitle">Study water bodies in Maryland</h3>
           <p>Choose a marker to filter records by water body. These are schematic river locations, not sample points.</p>
@@ -199,7 +212,30 @@ body { min-height: 100vh; }
         </aside></details>
       <p class="record-meta" id="mapAvailability" hidden>An exact sampling-point map is not available for this state in the app yet. No locations are guessed.</p>
       <details class="maryland-evidence"><summary><b>State coverage and remaining gaps</b></summary><div id="coverageStatus" aria-live="polite"></div></details>
+      </div>
+      <div id="measurementPanel" class="record-tabpanel" role="tabpanel" aria-labelledby="measurementsTab" hidden>
+        <h3 class="measurement-panel-title">Concentrations and surface abundance</h3>
+        <p class="explorer-intro">Review the North Carolina records matching your search and filters. Filters remain active when you switch between these sections.</p>
+
+
+      <div class="explorer-layout">
+
+        <div class="record-results">
+          <div class="record-toolbar"><span id="recordCount" class="record-count" aria-live="polite"></span><label class="select-visible"><input id="selectVisible" type="checkbox"> Select visible records</label><button id="downloadCsv" class="download-button secondary-download" type="button">Download filtered CSV</button><button id="downloadSelectedCsv" class="download-button" type="button" disabled>Download selected CSV</button><button id="downloadSelectedRis" class="download-button" type="button" disabled>Export selected RIS</button></div><div id="selectionStatus" class="selection-status" aria-live="polite"></div>
+          <div id="recordList" class="record-list" aria-live="polite"></div>
+        </div>
+      </div>
+      </div>
+
     </section>
+    <section class="comparison" aria-labelledby="compareTitle">
+      <h2 id="compareTitle">Compare reported measurements</h2>
+      <p class="comparison-intro" id="comparisonScope" aria-live="polite">Uses the state, river, site, search and study filters above.</p>
+      <div class="compare-control"><label for="compareMetric">Sample type and unit</label><select id="compareMetric"></select></div>
+      <p class="compare-note">This is a contextual review, not a pollution ranking. Matching units and sample types alone do not make studies comparable: check particle size, collection method, result statistic, sampling dates and evidence source. No units are converted here.</p>
+      <div id="compareChart" aria-live="polite"></div>
+    </section>
+
     <section class="explorer" aria-labelledby="regionalTitle">
       <h2 id="regionalTitle">State research summary</h2>
       <p class="explorer-intro" id="regionalNotice">Choose a state above to view its research context.</p>
@@ -272,60 +308,6 @@ body { min-height: 100vh; }
         <p class="md-summary-links">These study summaries do not represent every North Carolina river and do not prove the source of individual particles.</p>
       </div>
     </section>
-
-    <section class="comparison" aria-labelledby="compareTitle">
-      <h2 id="compareTitle">Compare reported measurements</h2>
-      <p class="comparison-intro" id="comparisonScope" aria-live="polite">Uses the state, river, site, search and study filters above.</p>
-      <div class="compare-control"><label for="compareMetric">Sample type and unit</label><select id="compareMetric"></select></div>
-      <p class="compare-note">This is a contextual review, not a pollution ranking. Matching units and sample types alone do not make studies comparable: check particle size, collection method, result statistic, sampling dates and evidence source. No units are converted here.</p>
-      <div id="compareChart" aria-live="polite"></div>
-      <h3>Can these records be compared?</h3>
-      <div id="selectedComparison" aria-live="polite"></div>
-    </section>
-    <section class="sampling-guide" aria-labelledby="samplingTitle">
-      <h2 id="samplingTitle">How the measurements are collected</h2>
-      <p class="sampling-intro">The unit depends on what researchers sampled. These simple illustrations help explain the three sample types in this dataset.</p>
-      <div class="sampling-cards">
-        <article class="sampling-card">
-          <div class="sampling-visual"><svg viewBox="0 0 220 112" role="img" aria-labelledby="areaTitle areaDesc"><title id="areaTitle">Illustration of surface-water sampling</title><desc id="areaDesc">A sampling net sweeps the surface of a river.</desc><path d="M0 57 Q28 48 55 57 T110 57 T165 57 T220 57 V112 H0Z" fill="#b9dfd5"/><path d="M0 74 Q28 65 55 74 T110 74 T165 74 T220 74" fill="none" stroke="#6cb4a5" stroke-width="3"/><path d="M39 20 L99 52" stroke="#725b39" stroke-width="4" stroke-linecap="round"/><path d="M91 44 L121 51 L111 77 L81 69Z" fill="#fff" stroke="#176b58" stroke-width="3"/><path d="M87 50 L115 57 M84 59 L112 66" stroke="#9bbcaf" stroke-width="1.5"/><circle cx="143" cy="46" r="3" fill="#bf8a4c"/><circle cx="158" cy="61" r="2.5" fill="#bf8a4c"/><circle cx="135" cy="81" r="3" fill="#bf8a4c"/><path d="M133 30 H195" stroke="#176b58" stroke-width="1.5" stroke-dasharray="4 4"/><text x="135" y="24" fill="#176b58" font-size="10" font-family="sans-serif">surface area</text></svg></div>
-          <h3>Surface-water particle abundance</h3><span class="sampling-unit">particles/km²</span><p>Counts particles collected across a measured water-surface area.</p>
-        </article>
-        <article class="sampling-card">
-          <div class="sampling-visual"><svg viewBox="0 0 220 112" role="img" aria-labelledby="volumeTitle volumeDesc"><title id="volumeTitle">Illustration of a water sample bottle</title><desc id="volumeDesc">A marked bottle holds a known volume of water for filtering and counting.</desc><path d="M90 21 H130 V33 L140 43 V91 Q140 98 133 98 H87 Q80 98 80 91 V43 L90 33Z" fill="#fff" stroke="#176b58" stroke-width="3"/><path d="M84 67 H136 V91 Q136 94 132 94 H88 Q84 94 84 91Z" fill="#b9dfd5"/><path d="M90 20 H130 V30 H90Z" fill="#d6e7da" stroke="#176b58" stroke-width="2"/><path d="M143 54 H156 M143 64 H152 M143 74 H156" stroke="#bf8a4c" stroke-width="2"/><text x="161" y="69" fill="#725b39" font-size="11" font-family="sans-serif">1 L</text><circle cx="96" cy="78" r="2.5" fill="#bf8a4c"/><circle cx="113" cy="87" r="2.5" fill="#bf8a4c"/><circle cx="124" cy="72" r="2.5" fill="#bf8a4c"/><path d="M30 88 C45 66 60 65 73 83" fill="none" stroke="#6cb4a5" stroke-width="3"/><path d="M42 81 l7 -4 5 7 -7 4z" fill="#fff" stroke="#176b58" stroke-width="2"/></svg></div>
-          <h3>Water concentration</h3><span class="sampling-unit">particles/L</span><p>Counts particles found in a known volume of water, often after filtering.</p>
-        </article>
-        <article class="sampling-card">
-          <div class="sampling-visual"><svg viewBox="0 0 220 112" role="img" aria-labelledby="sedimentTitle sedimentDesc"><title id="sedimentTitle">Illustration of sediment sampling</title><desc id="sedimentDesc">A sample jar collects sediment from the river bottom.</desc><path d="M0 57 Q30 50 58 58 T116 58 T174 58 T220 58 V112 H0Z" fill="#d5e9e1"/><path d="M0 83 Q28 72 55 82 T110 82 T165 82 T220 82 V112 H0Z" fill="#c9b99e"/><path d="M82 29 H138 V39 L145 46 V88 Q145 94 139 94 H81 Q75 94 75 88 V46 L82 39Z" fill="#fff" stroke="#176b58" stroke-width="3"/><path d="M79 70 H141 V87 Q141 90 137 90 H83 Q79 90 79 87Z" fill="#b9996b"/><path d="M83 28 H137 V37 H83Z" fill="#d6e7da" stroke="#176b58" stroke-width="2"/><circle cx="91" cy="78" r="2.5" fill="#bf8a4c"/><circle cx="111" cy="84" r="2.5" fill="#725b39"/><circle cx="128" cy="75" r="2.5" fill="#bf8a4c"/><path d="M157 38 L177 28" stroke="#725b39" stroke-width="3" stroke-linecap="round"/><path d="M151 43 L161 48 L156 60 L146 55Z" fill="#fff" stroke="#176b58" stroke-width="2"/></svg></div>
-          <h3>Sediment abundance</h3><span class="sampling-unit">particles/kg or particles/g</span><p>Counts particles relative to the mass of sediment collected.</p>
-        </article>
-      </div>
-      <p class="illustration-note">Illustrations are explanatory, not photographs of the cited sampling sites or experiments.</p>
-    </section>
-    <section class="pathways" aria-labelledby="pathwaysTitle">
-      <h2 id="pathwaysTitle">How microplastics reach water bodies</h2>
-      <p class="pathways-intro">Plastic particles can be created directly at small sizes or form as larger plastic breaks down. Rain, runoff, wastewater, wind, and direct releases can carry them from land into streams, rivers, lakes, and estuaries.</p>
-      <div class="pathway-flow">
-        <article class="pathway-card">
-          <div class="pathway-art"><svg viewBox="0 0 220 94" role="img" aria-label="Plastic litter fragmenting outdoors and washing toward a drain"><path d="M0 65 H220 V94 H0Z" fill="#dce8d8"/><path d="M0 73 L220 73" stroke="#bdcdbd" stroke-width="2"/><path d="M40 20 L66 17 L72 55 L45 58Z" fill="#d9e6ef" stroke="#547184" stroke-width="2"/><path d="M45 28 L68 27 M44 37 L69 36" stroke="#9ab4c2" stroke-width="2"/><path d="M82 48 l13 -6 6 9 -13 6z M104 42 l9 2 -2 10 -9 -2z M122 52 l12 -4 3 7 -12 4z" fill="#bf8a4c"/><path d="M150 28 C160 38 165 45 171 54" fill="none" stroke="#547184" stroke-width="2" stroke-dasharray="4 4"/><path d="M167 49 L173 56 L178 48" fill="none" stroke="#547184" stroke-width="2"/><path d="M177 61 h26 v19 h-26z" fill="#7e9390"/><path d="M181 65 h18 M181 71 h18 M181 77 h18" stroke="#dce8d8" stroke-width="2"/><circle cx="90" cy="70" r="2" fill="#bf8a4c"/><circle cx="112" cy="69" r="2" fill="#bf8a4c"/></svg></div>
-          <div class="pathway-copy"><h3>Litter breaks into fragments</h3><p>Sunlight and weathering can break bottles, bags, and other plastic debris into smaller pieces. Wind and rain can move litter and fragments toward drains and waterways.</p><div class="pathway-tail"><span>Land surfaces</span><span class="pathway-arrow">→</span><span>Runoff / wind</span></div></div>
-        </article>
-        <article class="pathway-card">
-          <div class="pathway-art"><svg viewBox="0 0 220 94" role="img" aria-label="Laundry fibers and household wastewater passing through a treatment plant"><path d="M0 69 H220 V94 H0Z" fill="#cfe5e3"/><path d="M33 24 h38 v38 H33z" fill="#fff" stroke="#547184" stroke-width="2"/><circle cx="52" cy="44" r="11" fill="#dceef1" stroke="#6b9ba3" stroke-width="2"/><path d="M38 29 h8 M60 29 h6" stroke="#547184" stroke-width="2"/><path d="M44 20 q4 -9 8 0 M55 20 q4 -9 8 0" stroke="#bf8a4c" stroke-width="2" fill="none"/><path d="M79 44 H103" stroke="#547184" stroke-width="3"/><path d="M98 39 L105 44 L98 49" stroke="#547184" stroke-width="2" fill="none"/><path d="M108 31 h40 v34 h-40z" fill="#e9f0ea" stroke="#547184" stroke-width="2"/><path d="M116 31 v-9 h9 v9 M132 31 v-9 h9 v9" fill="#dce8d8" stroke="#547184" stroke-width="2"/><path d="M116 44 h24 M116 51 h24 M116 58 h24" stroke="#9ab4a9" stroke-width="2"/><path d="M149 49 H187" stroke="#547184" stroke-width="3"/><path d="M182 44 L190 49 L182 54" stroke="#547184" stroke-width="2" fill="none"/><circle cx="170" cy="41" r="2" fill="#bf8a4c"/><circle cx="177" cy="55" r="2" fill="#bf8a4c"/></svg></div>
-          <div class="pathway-copy"><h3>Wastewater effluent</h3><p>Washing synthetic fabrics releases microfibers. Some particles can pass through treatment or be carried with treatment residuals; treated effluent can enter surface waters.</p><div class="pathway-tail"><span>Homes</span><span class="pathway-arrow">→</span><span>Wastewater plant</span><span class="pathway-arrow">→</span><span>Waterway</span></div></div>
-        </article>
-        <article class="pathway-card">
-          <div class="pathway-art"><svg viewBox="0 0 220 94" role="img" aria-label="Rain carrying road dust and tire-wear particles into a storm drain and stream"><path d="M0 64 H220 V94 H0Z" fill="#cfe5e3"/><path d="M0 49 H129 V66 H0Z" fill="#77847f"/><path d="M8 57 H120" stroke="#f1ead8" stroke-width="2" stroke-dasharray="12 8"/><path d="M51 33 q13 -12 26 0 v13 H51Z" fill="#58746d"/><circle cx="60" cy="48" r="5" fill="#253b38"/><circle cx="82" cy="48" r="5" fill="#253b38"/><path d="M133 48 h25 v18 h-25z" fill="#718784"/><path d="M138 53 h15 M138 58 h15 M138 63 h15" stroke="#dce8d8" stroke-width="1.5"/><path d="M29 18 v20 M43 16 v20 M57 19 v16" stroke="#7c9ba2" stroke-width="2"/><circle cx="119" cy="47" r="2" fill="#bf8a4c"/><circle cx="165" cy="58" r="2" fill="#bf8a4c"/><circle cx="177" cy="70" r="2" fill="#bf8a4c"/><path d="M159 57 C178 57 183 63 191 70" fill="none" stroke="#547184" stroke-width="2" stroke-dasharray="4 3"/></svg></div>
-          <div class="pathway-copy"><h3>Stormwater and road runoff</h3><p>Rain can wash road dust, tire-wear particles, and plastic litter from streets and parking areas into storm drains, streams, and rivers.</p><div class="pathway-tail"><span>Roads</span><span class="pathway-arrow">→</span><span>Storm drains</span><span class="pathway-arrow">→</span><span>Streams</span></div></div>
-        </article>
-        <article class="pathway-card">
-          <div class="pathway-art"><svg viewBox="0 0 220 94" role="img" aria-label="Industrial plastic pellets or fragments directly released near a waterway"><path d="M0 65 H220 V94 H0Z" fill="#cfe5e3"/><path d="M0 71 Q30 62 60 71 T120 71 T180 71 T240 71" fill="none" stroke="#6cb4a5" stroke-width="3"/><path d="M36 35 h87 v30 H36z" fill="#dce8d8" stroke="#547184" stroke-width="2"/><path d="M44 35 V18 h21 v17 M72 35 V13 h23 v22 M104 35 V23 h12 v12" fill="#e9f0ea" stroke="#547184" stroke-width="2"/><path d="M145 18 v31" stroke="#547184" stroke-width="3"/><path d="M140 44 l5 9 5 -9" fill="none" stroke="#547184" stroke-width="2"/><circle cx="142" cy="60" r="3" fill="#bf8a4c"/><circle cx="154" cy="64" r="3" fill="#bf8a4c"/><circle cx="166" cy="58" r="3" fill="#bf8a4c"/><path d="M181 28 l12 5 -4 10 -12 -5z M198 49 l10 3 -3 8 -10 -3z" fill="#bf8a4c"/><path d="M171 33 l7 -8 6 7 -6 7z" fill="#bf8a4c"/></svg></div>
-          <div class="pathway-copy"><h3>Direct releases</h3><p>Plastic manufacturing pellets or other plastic materials can spill during handling or transport and enter nearby waterways. These are potential pathways, not confirmed sources for the records shown.</p><div class="pathway-tail"><span>Handling / spills</span><span class="pathway-arrow">→</span><span>Nearby water</span></div></div>
-        </article>
-      </div>
-      <div class="pathway-destination"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M0 17 Q10 10 20 17 T40 17 V30 H0Z" fill="#6cb4a5"/><path d="M0 12 Q10 5 20 12 T40 12" fill="none" stroke="#176b58" stroke-width="2"/><circle cx="12" cy="21" r="2" fill="#bf8a4c"/><circle cx="27" cy="25" r="2" fill="#bf8a4c"/></svg><span>Water flows can carry particles downstream. Depending on particle properties and water conditions, they may float, remain suspended, or settle into sediment.</span></div>
-      <p class="pathway-caveat"><b>Important:</b> this overview describes general pathways reported by NOAA and EPA. It does not identify which source contributed particles to a particular river or prove a source for any concentration record in this app.</p>
-      <p class="pathway-sources"><b>Sources:</b> <a href="https://marinedebris.noaa.gov/what-marine-debris/microplastics" target="_blank" rel="noopener">NOAA Marine Debris Program: Microplastics</a> · <a href="https://www.epa.gov/plastics/impacts-plastic-pollution" target="_blank" rel="noopener">U.S. EPA: Impacts of plastic pollution</a> · <a href="https://www.epa.gov/nutrientpollution/sources-and-solutions-stormwater" target="_blank" rel="noopener">U.S. EPA: Stormwater</a> · <a href="https://pubs.usgs.gov/publication/cir1521/full" target="_blank" rel="noopener">USGS: Microplastic transport and fate</a></p>
-    </section>
     <section class="project" aria-labelledby="studentTitle">
       <div class="projecthead"><div><h2 id="studentTitle">Related treatment prototype: Mia Heller’s ferrofluid system</h2><p>A 2025 science-fair project tested a magnetic-liquid approach for capturing microplastics.</p></div><span class="tag">Student project result</span></div>
       <div class="prmetrics"><span><b>95.52%</b> microplastics removed in project tests</span><span><b>87.15%</b> ferrofluid recovered</span></div>
@@ -353,6 +335,14 @@ body { min-height: 100vh; }
     </section>
     <footer><span>Prototype only · historical study records and research status</span><span>No live monitoring or predicted values</span><p>Measurements are historical and source-specific; they do not represent current or river-wide conditions.</p></footer>
   </main>
+
+<button type="button" id="openSelectedComparison" class="compare-float" aria-haspopup="dialog" aria-controls="comparisonDialog" hidden>Compare selected (2)</button>
+<div id="comparisonDialog" class="compare-backdrop" hidden>
+  <section class="compare-dialog" role="dialog" aria-modal="true" aria-labelledby="comparisonDialogTitle" tabindex="-1">
+    <div class="compare-dialog-head"><div><h2 id="comparisonDialogTitle">Compare selected records</h2><p>Review reported values, methods, sample types, and missing details side by side.</p></div><button type="button" id="closeSelectedComparison" class="compare-dialog-close">Close</button></div>
+    <div id="selectedComparison" aria-live="polite"></div>
+  </section>
+</div>
     <section class="ai-chat side-chat" id="researchChatPanel" aria-labelledby="aiChatTitle" hidden>
       <div class="chat-panel-head"><h2 id="aiChatTitle">Microplastics Assist</h2><button type="button" class="chat-close" id="closeResearchChat" aria-label="Close research chat panel">Close</button></div>
       <p class="ai-chat-intro">Ask about the curated study records. Factual answers show source links; when the records have no verified measurement for your question, the assistant says so.</p>
@@ -1090,7 +1080,13 @@ body { min-height: 100vh; }
           ${rows.map(({label,a,b,status})=>`<tr><th scope="row">${esc(label)}</th><td>${esc(a||"Not recorded")}</td><td>${esc(b||"Not recorded")}</td><td>${esc(status)}</td></tr>`).join("")}
           </tbody></table></div>`;
     }
-    function updateSelectionControls(){renderSelectedComparison();const visible=visibleBrowseRecords(),selected=selectedBrowseIds.size;selectionStatus.textContent=selected+" record"+(selected===1?"":"s")+" selected · "+visible.length+" currently visible (selection includes records hidden by filters)";downloadSelectedCsv.disabled=!selected;downloadSelectedRis.disabled=!selected;selectVisible.checked=visible.length>0&&visible.every(r=>selectedBrowseIds.has(r.id));selectVisible.indeterminate=visible.some(r=>selectedBrowseIds.has(r.id))&&!selectVisible.checked}
+    const comparisonLauncher=document.getElementById("openSelectedComparison"),comparisonDialog=document.getElementById("comparisonDialog"),closeComparisonButton=document.getElementById("closeSelectedComparison");
+    function closeSelectedComparisonDialog(){comparisonDialog.hidden=true;comparisonLauncher.focus()}
+    comparisonLauncher.addEventListener("click",()=>{if(selectedBrowseIds.size!==2)return;comparisonDialog.hidden=false;closeComparisonButton.focus()});
+    closeComparisonButton.addEventListener("click",closeSelectedComparisonDialog);
+    comparisonDialog.addEventListener("click",event=>{if(event.target===comparisonDialog)closeSelectedComparisonDialog()});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!comparisonDialog.hidden)closeSelectedComparisonDialog()});
+    function updateSelectionControls(){renderSelectedComparison();const visible=visibleBrowseRecords(),selected=selectedBrowseIds.size;comparisonLauncher.hidden=selected!==2;selectionStatus.textContent=selected+" record"+(selected===1?"":"s")+" selected"+(selected===2?" · Use Compare selected to review them":selected>2?" · Select exactly two records to compare":"")+" · "+visible.length+" currently visible (selection includes records hidden by filters)";downloadSelectedCsv.disabled=!selected;downloadSelectedRis.disabled=!selected;selectVisible.checked=visible.length>0&&visible.every(r=>selectedBrowseIds.has(r.id));selectVisible.indeterminate=visible.some(r=>selectedBrowseIds.has(r.id))&&!selectVisible.checked}
     function renderCoverage(){
       const names=listedWaterBodies();
       const rows=names.map(name=>{const matching=stateRecords().filter(r=>r.river===name),c=matching.filter(r=>r.resultType==="concentration").length;return [name,c,matching.length-c]});
@@ -1200,9 +1196,13 @@ body { min-height: 100vh; }
     function exportCsv(found,filename){const headers=["Water body","State / study region","Result type","Evidence source type","Study site/scope","Sampling period","Sampling year(s)","Sample type","Metric","Reported value","Unit","Method","Sampling volume or mass","Particle size range","Identification method","Quality checks","Latitude","Longitude","Coordinate source","Full reference","Source links"],rows=[headers,...found.map(r=>[r.river,r.state,r.resultLabel,r.evidence,r.site,r.period,r.years.length?r.years.join("; "):"Not stated in current summary",r.matrix,r.metric,r.value,r.unit,r.method,r.methods.samplingVolume,r.methods.sizeRange,r.methods.identification,r.methods.qualityChecks,r.latitude??"",r.longitude??"",r.coordinateSource||"",r.citation,r.links.map(a=>a[0]+": "+a[1]).join(" | ")])].map(row=>row.map(csvCell).join(","));downloadBlob(filename,rows.join("\r\n"),"text/csv;charset=utf-8")}
     function exportRis(found){const ris=found.map(r=>["TY  - GEN","TI  - "+r.river+" — "+r.metric,"N1  - "+r.citation,"N1  - Result type: "+r.resultLabel,"N1  - Evidence source: "+r.evidence,"N1  - Sample type: "+r.matrix,"N1  - Scope: "+r.site,...r.links.flatMap(a=>["UR  - "+a[1],"N1  - "+a[0]]),...(r.latitude!=null&&r.longitude!=null?["N1  - Published coordinates: "+r.latitude+", "+r.longitude+(r.coordinateSource?" ("+r.coordinateSource+")":"")]:[]),"ER  - "].join("\r\n")).join("\r\n\r\n");downloadBlob("microplastics-selected-records.ris",ris,"application/x-research-info-systems;charset=utf-8")}
     document.getElementById("compareMetric").addEventListener("change",renderComparison);
+    function showComparison(){
+      requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById("compareTitle").scrollIntoView({behavior:"smooth",block:"start"})));
+    }
     filterState.addEventListener("change",()=>updateState());
-    filterRiver.addEventListener("change",()=>{updateSiteOptions();renderBrowseRecords()});
-    [filterSite,filterYear,filterMatrix,filterUnit,filterResultType,filterEvidence].forEach(select=>select.addEventListener("change",renderBrowseRecords));
+    filterRiver.addEventListener("change",()=>{updateSiteOptions();renderBrowseRecords();if(filterRiver.value)showComparison()});
+    filterSite.addEventListener("change",()=>{renderBrowseRecords();if(filterSite.value)showFilteredResults()});
+    [filterYear,filterMatrix,filterUnit,filterResultType,filterEvidence].forEach(select=>select.addEventListener("change",renderBrowseRecords));
     selectVisible.addEventListener("change",()=>{for(const r of visibleBrowseRecords()){if(selectVisible.checked)selectedBrowseIds.add(r.id);else selectedBrowseIds.delete(r.id)}renderBrowseRecords()});
     document.querySelectorAll(".map-marker").forEach(marker=>{const choose=()=>{if(filterState.value==="Maryland" && marker.dataset.mapWaterbody==="Nash Run"){return}filterRiver.value=marker.dataset.mapWaterbody;updateSiteOptions();renderBrowseRecords();document.getElementById("explorerTitle").scrollIntoView({behavior:"smooth",block:"start"})};marker.addEventListener("click",choose);marker.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();choose()}})});
     downloadCsv.addEventListener("click",()=>exportCsv(visibleBrowseRecords(),"microplastics-filtered-records.csv"));
@@ -1232,12 +1232,29 @@ body { min-height: 100vh; }
     updateSiteOptions();
     renderBrowseRecords();
     function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+    const finderTab=document.getElementById("findRecordsTab"),measurementsTab=document.getElementById("measurementsTab");
+    const finderPanel=document.getElementById("recordFinderPanel"),measurementPanel=document.getElementById("measurementPanel");
+    function activateRecordTab(showMeasurements){
+      finderTab.setAttribute("aria-selected",String(!showMeasurements));finderTab.tabIndex=showMeasurements?-1:0;
+      measurementsTab.setAttribute("aria-selected",String(showMeasurements));measurementsTab.tabIndex=showMeasurements?0:-1;
+      finderPanel.hidden=showMeasurements;measurementPanel.hidden=!showMeasurements;
+    }
+    function showFilteredResults(){
+      activateRecordTab(true);
+      requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById("recordCount").scrollIntoView({behavior:"smooth",block:"center"})));
+    }
+    finderTab.addEventListener("click",()=>activateRecordTab(false));
+    measurementsTab.addEventListener("click",()=>activateRecordTab(true));
+    document.querySelectorAll('a[href="#recordList"]').forEach(link=>link.addEventListener("click",()=>activateRecordTab(true)));
+    [finderTab,measurementsTab].forEach((tab,index)=>tab.addEventListener("keydown",event=>{
+      if(event.key==="ArrowRight"||event.key==="ArrowLeft"){event.preventDefault();const next=index===0?measurementsTab:finderTab;next.focus();next.click();}
+    }));
     document.getElementById("searchForm").addEventListener("submit",event=>{
       event.preventDefault();
       // A new name search keeps the state scope and clears stale refinements.
       for(const filter of [filterRiver,filterSite,filterYear,filterMatrix,filterUnit,filterResultType,filterEvidence])filter.value="";
       updateSiteOptions();renderBrowseRecords();
-      document.getElementById("recordCount").scrollIntoView({behavior:"smooth",block:"center"});
+      showFilteredResults();
     });
     searchInput.addEventListener("input",renderBrowseRecords);
     document.getElementById("clearSearch").addEventListener("click",()=>{searchInput.value="";renderBrowseRecords();searchInput.focus()});

@@ -30,7 +30,7 @@ main {
 <body>
 <header><div><h1>Microplastics Water Data Analyzer</h1><p>A research browser for published microplastics measurements in U.S. waterways.</p></div><label for="state">Choose a state or district <select id="state"><option value="maryland">Maryland</option><option value="virginia" selected>Virginia</option><option value="north-carolina">North Carolina</option><option value="washington-dc">Washington, D.C.</option></select></label></header>
 
-<nav class="app-nav" aria-label="App sections"><button id="browseTab" type="button" aria-pressed="true">Browse records</button><button id="treatmentTab" type="button" aria-pressed="false">Treatment Methodologies</button><button id="calculatorTab" type="button" aria-pressed="false">Plastic-use calculator</button><button id="comparisonTab" type="button" aria-pressed="false">U.S. comparison context</button><button id="sourcesTab" type="button" aria-pressed="false">Methods &amp; policy sources</button></nav><main><p class="notice" id="scope" aria-live="polite">Virginia study records. <a id="direct" href="water-lookup-virginia.html" target="_blank" rel="noopener">Open state view separately</a></p><iframe id="stateView" title="Virginia microplastic study records" src="water-lookup-virginia.html"></iframe><section id="treatmentPanel" class="ml-panel" aria-labelledby="treatmentTitle" hidden>
+<nav class="app-nav" aria-label="App sections"><button id="browseTab" type="button" aria-pressed="true">Browse records</button><button id="treatmentTab" type="button" aria-pressed="false">Treatment Methodologies</button><button id="calculatorTab" type="button" aria-pressed="false">Plastic-use calculator</button><button id="comparisonTab" type="button" aria-pressed="false">U.S. comparison context</button><button id="sourcesTab" type="button" aria-pressed="false">Methods &amp; policy sources</button><button id="healthTab" type="button" aria-pressed="false">Health context</button></nav><main><p class="notice" id="scope" aria-live="polite">Virginia study records. <a id="direct" href="water-lookup-virginia.html" target="_blank" rel="noopener">Open state view separately</a></p><iframe id="stateView" title="Virginia microplastic study records" src="water-lookup-virginia.html"></iframe><section id="treatmentPanel" class="ml-panel" aria-labelledby="treatmentTitle" hidden>
 <h2 id="treatmentTitle" tabindex="-1">Treatment Technologies</h2>
 <p>Case studies on capturing and processing microplastics in water and wastewater.</p>
 <article aria-labelledby="ceramicTitle">
@@ -111,6 +111,14 @@ main {
 <article><h3>Penn Water Center · bottled-water measurement context</h3><p>This commentary raises the issue that bottled-water microplastic counts vary depending on which source and measurement results are consulted. Use it as context for explaining why reported counts need their sampling and analytical methods alongside them. It is not a U.S. river dataset; use primary studies, rather than this commentary, for quantitative records.</p><a href="https://watercenter.sas.upenn.edu/splash/how-many-microplastics-are-bottled-water-it-depends-who-you-ask" target="_blank" rel="noopener">Penn Water Center: How many microplastics are in bottled water? It depends who you ask</a></article>
 <p class="ml-muted">Resource status checked November 25, 2026. Linked pages may be updated by their publishers. Background, historical survey results, and operational statistics are kept separate from measured concentration records.</p>
 </section>
+<section id="healthPanel" class="ml-panel comparison-context" aria-labelledby="healthTitle" hidden>
+<h2 id="healthTitle" tabindex="-1">Microplastics and human health: what detection does—and does not—show</h2>
+<p>This app reports measurements from published water studies. Detecting a particle shows that it was present in the sampled material; detection alone does not establish a health effect or quantify a person’s exposure.</p>
+<article><h3>Exposure estimates have uncertainty</h3><p>A probabilistic model estimated median intake at 583 nanograms per day for adults and 184 nanograms per day for children, based on eight food types and air. These are modeled estimates for the sources and particle sizes included in that study, not direct measurements of every person’s total exposure.</p><a href="https://doi.org/10.1021/acs.est.0c07384" target="_blank" rel="noopener">Mohamed Nor et al. (2021), <i>Environmental Science &amp; Technology</i></a></article>
+<article><h3>Animal-study doses are study-specific</h3><p>Toxicology results depend on the polymer, particle size and shape, dose, exposure route, and study duration. Animal findings can help identify potential hazards, but a dose from one study is not a universal human safety threshold. Comparisons with estimated human exposure also require consistent units and clear assumptions.</p></article>
+<article><h3>What current evidence says</h3><p>The FDA says current scientific evidence does not demonstrate that levels of microplastics and nanoplastics detected in foods pose a health risk. The agency also notes that measurement methods vary and that more research is needed to assess potential health effects. This statement concerns food; it does not resolve every exposure route or every type of particle.</p><a href="https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods" target="_blank" rel="noopener">FDA: Microplastics and nanoplastics in foods</a></article>
+<p class="ml-muted">Use this section as health context, not as an individual medical assessment or as a substitute for the original study details.</p>
+</section>
 </main>
 <script>
 const states={maryland:'Maryland',virginia:'Virginia','north-carolina':'North Carolina','washington-dc':'Washington, D.C.'};
@@ -125,11 +133,13 @@ const treatmentTab = document.getElementById('treatmentTab');
 const calculatorTab = document.getElementById('calculatorTab');
 const comparisonTab = document.getElementById('comparisonTab');
 const sourcesTab = document.getElementById('sourcesTab');
+const healthTab = document.getElementById('healthTab');
 const treatmentPanel = document.getElementById('treatmentPanel');
 const calculatorPanel = document.getElementById('calculatorPanel');
 const comparisonPanel = document.getElementById('comparisonPanel');
 const sourcesPanel = document.getElementById('sourcesPanel');
-const sectionTabs = [[browseTab,'browse'],[treatmentTab,'treatment'],[calculatorTab,'calculator'],[comparisonTab,'comparison'],[sourcesTab,'sources']];
+const healthPanel = document.getElementById('healthPanel');
+const sectionTabs = [[browseTab,'browse'],[treatmentTab,'treatment'],[calculatorTab,'calculator'],[comparisonTab,'comparison'],[sourcesTab,'sources'],[healthTab,'health']];
 function showSection(section) {
   const browse = section === 'browse';
   frame.hidden = !browse; scope.hidden = !browse; select.disabled = !browse;
@@ -137,14 +147,16 @@ function showSection(section) {
   calculatorPanel.hidden = section !== 'calculator';
   comparisonPanel.hidden = section !== 'comparison';
   sourcesPanel.hidden = section !== 'sources';
+  healthPanel.hidden = section !== 'health';
   for (const [tab,key] of sectionTabs) tab.setAttribute('aria-pressed',String(key===section));
-  if (!browse) document.getElementById(section === 'treatment' ? 'treatmentTitle' : section === 'calculator' ? 'calculatorTitle' : section === 'comparison' ? 'comparisonTitle' : 'sourcesTitle').focus();
+  if (!browse) document.getElementById(section === 'treatment' ? 'treatmentTitle' : section === 'calculator' ? 'calculatorTitle' : section === 'comparison' ? 'comparisonTitle' : section === 'sources' ? 'sourcesTitle' : 'healthTitle').focus();
 }
 browseTab.addEventListener('click', () => showSection('browse'));
 treatmentTab.addEventListener('click', () => showSection('treatment'));
 calculatorTab.addEventListener('click', () => showSection('calculator'));
 comparisonTab.addEventListener('click', () => showSection('comparison'));
 sourcesTab.addEventListener('click', () => showSection('sources'));
+healthTab.addEventListener('click', () => showSection('health'));
 
 function updateCalculator() {
   const groups = [['bagsWeekly','bagsSwap','bagsMass'],['bottlesWeekly','bottlesSwap','bottlesMass'],['containersWeekly','containersSwap','containersMass']];

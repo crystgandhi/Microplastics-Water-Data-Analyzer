@@ -2,9 +2,10 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "AquaPlastic – Microplastics Water Data Analyzer"
 type: software
+doi: "10.5281/zenodo.24836336"
 authors:
-  - family-names: Muthuselvam
-    given-names: Gandhimathi
+  - family-names: "Gandhimathi"
+    given-names: "R."
 version: 1.0.0
 license: MIT
 url: "https://microplastics-water-data-analyzer.pages.dev"

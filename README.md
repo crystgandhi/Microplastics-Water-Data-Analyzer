@@ -1,5 +1,5 @@
 # AquaPlastic — Microplastics Water Data Analyzer
-
+![[DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836336.svg)](https://doi.org/10.5281/zenodo.24836336)
 **Research · Data Analytics · Environmental Sustainability**
 
 AquaPlastic is a browser-based research platform for exploring published microplastic measurements in U.S. water bodies, comparing compatible records, and understanding analytical methods, treatment approaches and environmental implications. It supports evidence-informed water-quality research and the objectives of UN Sustainable Development Goals 6 (Clean Water and Sanitation) and 14 (Life Below Water).

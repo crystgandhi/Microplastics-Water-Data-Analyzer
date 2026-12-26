@@ -1,4 +1,4 @@
-const states = {
+const states = {pennsylvania:'Pennsylvania','new-york':'New York',
     maryland: 'Maryland',
     virginia: 'Virginia',
     'north-carolina': 'North Carolina',

@@ -66,6 +66,9 @@ if(aKey&&aKey===bKey){
 }
 const rows=[], val=(p,k)=>{const v=el(p+k).value.trim().toLowerCase();return ['method','idmethod'].includes(k)&&v==='other — specify'?el(p+k+'Other').value.trim().toLowerCase():v;}, missing=v=>!v||/^(unknown|not reported|n\/a|none)$/.test(v), add=(label,result,state)=>rows.push({label,result,state});
 const sides=['A','B'];
+if([aKey,bKey].some(k=>k?.startsWith('chesapeake-2026-')))add('Site occurrence','The survey records detection by shape. Compare the site matrix only. Concentrations cannot be calculated.','fail');
+const cbFlow=sides.map(p=>{const text=val(p,'details');return [/\bbase[ -]?flow\b/.test(text),/\bstorm[ -]?flow\b/.test(text)].join('/')});
+if(cbFlow[0]!==cbFlow[1]||cbFlow.includes('true/true')||[aKey,bKey].includes('maryland-10'))add('Flow conditions','Review flow timing. Separate baseflow and stormflow observations before comparing. Pooled site counts cannot establish event concentrations.','review');
 const reported=p=>el(p+'unit').selectedOptions?.[0]?.dataset.reportedUnit;
 const unsupported=sides.filter(reported);
 const units=sides.map(p=>el(p+'unit').value);
@@ -178,7 +181,7 @@ if(ftirPair&&hasProtocol)for(const [k,label] of Object.entries(ftirFields)){
  add(label,gaps.length?'Review '+gaps.join(' and ')+': incomplete spectral documentation':differs?'Different protocols. Review before comparing.':'Matching entries',gaps.length||differs?'review':'pass');
 }
 if(ftirPair&&!hasProtocol)spectralNotes.push('FTIR protocol not assessed. A provisional match covers only the other metadata. Verify the spectral library, match rule and selection strategy before using these results.');
-const keys={'FTIR fiber identification':['fiber'],'Composite duration':['duration'],'Record A composite duration':['duration'],'Record B composite duration':['duration'],'Catalog selection':['catalog'],'Sample category':['cat'],'Measurement unit':['unit'],'Sampling method':['method'],'Polymer identification method':['idmethod'],'Particle-size range':['lo','hi'],'Measured concentration':['conc'],'Additional methodological details':['details'],'Scope':['cat'],'Sample matrix and unit':['cat','unit']};
+const keys={'Flow conditions':['details'],'Site occurrence':['catalog'],'FTIR fiber identification':['fiber'],'Composite duration':['duration'],'Record A composite duration':['duration'],'Record B composite duration':['duration'],'Catalog selection':['catalog'],'Sample category':['cat'],'Measurement unit':['unit'],'Sampling method':['method'],'Polymer identification method':['idmethod'],'Particle-size range':['lo','hi'],'Measured concentration':['conc'],'Additional methodological details':['details'],'Scope':['cat'],'Sample matrix and unit':['cat','unit']};
 for(const [key,name] of Object.entries({...evidence,...ftirFields}))keys[name]=[key];
 for(const row of rows.filter(r=>r.state!=='pass')){
  for(const p of ['A','B']){

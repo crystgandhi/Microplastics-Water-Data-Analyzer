@@ -702,5 +702,230 @@
     "value": "0.24–0.96 pieces/g",
     "unit": "pieces/g",
     "id": 16
+  },
+  {
+    "recordKey": "chesapeake-2026-03",
+    "id": 17,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Patapsco River",
+    "site": "Baltimore City",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-04",
+    "id": 18,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Choptank River",
+    "site": "Dorchester County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments, beads. Not detected: film",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 1
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-05",
+    "id": 19,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Nanticoke River",
+    "site": "Dorchester County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-06",
+    "id": 20,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Susquehanna River Mouth",
+    "site": "Harford County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-07",
+    "id": 21,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Chesapeake Bay",
+    "site": "Talbot County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
   }
 ]

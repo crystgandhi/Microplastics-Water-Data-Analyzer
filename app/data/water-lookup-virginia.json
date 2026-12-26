@@ -1,0 +1,1475 @@
+[
+  {
+    "state": "Virginia",
+    "river": "Four Mile Run",
+    "site": "Four Mile Run, Northern Virginia. Published abstract combines environmental water and treated-wastewater samples; separate stream-only results have not been extracted here.",
+    "period": "Sampling dates not verified in this app; study published 2020",
+    "years": [],
+    "matrix": "Mixed water / treated effluent",
+    "metric": "Reported concentration range across stream-water and treated-effluent samples",
+    "value": "0.01–0.24 particles/L",
+    "unit": "particles/L",
+    "method": "Land-based collection and analysis of 100 L water samples; range combines environmental and treated-wastewater samples and is not a river-wide average.",
+    "methods": {
+      "samplingVolume": "100 L per sample, as described in the abstract.",
+      "sizeRange": "Not verified in this app; consult the full study.",
+      "identification": "Fibers were the most common reported category; particle-identification protocol needs full-text verification.",
+      "qualityChecks": "The authors note that 100 L was insufficient for reliable total microplastic mass measurement. Blank and recovery results have not been verified here."
+    },
+    "source": "Moser et al. (2020), Virginia Journal of Science.",
+    "citation": "Moser, K., Naughton-Rockwell, T., Wang, L., Litmans, E., & Manoogian, A. (2020). Assessing microplastic pollution in Four Mile Run, an urban stream in Northern Virginia. Virginia Journal of Science, 71(1/2), 1–17. https://doi.org/10.25778/ghvj-gb62",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read study record and abstract",
+        "https://digitalcommons.odu.edu/vjs/vol71/iss1/3/"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.25778/ghvj-gb62"
+      ]
+    ],
+    "id": 0,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Lafayette River",
+    "site": "Lafayette River estuary, Norfolk, Virginia. Exact sampling sites and coordinates have not been verified from the abstract.",
+    "period": "Sampling dates not verified; conference abstract listed for 2018",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Conference study identified; detailed results not verified",
+    "value": "No verified concentration recorded",
+    "unit": "Not applicable",
+    "method": "Study title and 2018 AGU Fall Meeting citation verified in Old Dominion University faculty publication listings; sampling and analytical details not verified.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified from the conference abstract.",
+      "qualityChecks": "Not verified; this record is a research lead, not a concentration dataset."
+    },
+    "source": "Hale et al. (2018), AGU Fall Meeting conference abstract; bibliographic record only.",
+    "citation": "Hale, R., Alvarado, A., Waggoner, D., Noffke, N., & Hatcher, P. G. (2018). Microplastics in the Lafayette River estuary, Norfolk, Virginia, USA [Conference abstract]. AGU Fall Meeting Abstracts. Listed by Old Dominion University: https://www.odu.edu/directory/rip-hale",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "ODU publication listing",
+        "https://www.odu.edu/directory/rip-hale"
+      ]
+    ],
+    "id": 1,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Conference abstract (preliminary)"
+  },
+  {
+    "state": "Virginia",
+    "river": "Stroubles Creek",
+    "site": "Stroubles Creek, near Blacksburg: five study sites pooled across two sampling seasons; urban stream. Not a New River mainstem measurement.",
+    "period": "March 6–7 and May 15–18, 2023",
+    "years": [
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Mean suspected microplastic concentration, pooled across seasons (rounded as in the published abstract)",
+    "value": "17.3 particles/L",
+    "unit": "particles/L",
+    "method": "Composite samples from five sites per stream in winter and spring; density separation and peroxide digestion; visual particle identification with subset micro-Raman characterization. Reported means represent sampled sites and dates.",
+    "methods": {
+      "samplingVolume": "250 mL surface-water composites and 100 g sediment composites collected per site.",
+      "sizeRange": "63 µm sieve used during extraction; filtration onto 0.45 µm filters. The filter pore size is not the effective lower particle-size cutoff.",
+      "identification": "Stereomicroscope identification of suspected particles; Nile red on a subset of filters and micro-Raman on a randomly selected particle subset. Not every counted particle was individually polymer-confirmed.",
+      "qualityChecks": "Pre-cleaned glass containers, filtered reagents, covered samples and cotton lab coats. Mean procedural blanks: 1 particle for water and 1.25 particles for sediment; authors subtracted matrix-specific average blank counts."
+    },
+    "source": "Gray et al. (2024), Environmental Research.",
+    "citation": "Gray, A., Mayer, K., Gore, B., Gaesser, M., & Ferguson, N. (2024). Microplastic burden in native (Cambarus appalachiensis) and non-native (Faxonius cristavarius) crayfish along semi-rural and urban streams in southwest Virginia, USA. Environmental Research, 258, 119494. https://doi.org/10.1016/j.envres.2024.119494",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Study abstract",
+        "https://pubmed.ncbi.nlm.nih.gov/38936498/"
+      ],
+      [
+        "Open full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/0dd88c66-4bee-4a46-86ee-a6e4ac44849e/content"
+      ]
+    ],
+    "id": 2,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Stroubles Creek",
+    "site": "Stroubles Creek, near Blacksburg: five study sites pooled across two sampling seasons; urban stream. Not a New River mainstem measurement.",
+    "period": "March 6–7 and May 15–18, 2023",
+    "years": [
+      "2023"
+    ],
+    "matrix": "Sediment",
+    "metric": "Mean suspected microplastic concentration, pooled across seasons (rounded as in the published abstract)",
+    "value": "140 particles/kg",
+    "unit": "particles/kg",
+    "method": "Composite samples from five sites per stream in winter and spring; density separation and peroxide digestion; visual particle identification with subset micro-Raman characterization. Reported means represent sampled sites and dates.",
+    "methods": {
+      "samplingVolume": "250 mL surface-water composites and 100 g sediment composites collected per site.",
+      "sizeRange": "63 µm sieve used during extraction; filtration onto 0.45 µm filters. The filter pore size is not the effective lower particle-size cutoff.",
+      "identification": "Stereomicroscope identification of suspected particles; Nile red on a subset of filters and micro-Raman on a randomly selected particle subset. Not every counted particle was individually polymer-confirmed.",
+      "qualityChecks": "Pre-cleaned glass containers, filtered reagents, covered samples and cotton lab coats. Mean procedural blanks: 1 particle for water and 1.25 particles for sediment; authors subtracted matrix-specific average blank counts."
+    },
+    "source": "Gray et al. (2024), Environmental Research.",
+    "citation": "Gray, A., Mayer, K., Gore, B., Gaesser, M., & Ferguson, N. (2024). Microplastic burden in native (Cambarus appalachiensis) and non-native (Faxonius cristavarius) crayfish along semi-rural and urban streams in southwest Virginia, USA. Environmental Research, 258, 119494. https://doi.org/10.1016/j.envres.2024.119494",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Study abstract",
+        "https://pubmed.ncbi.nlm.nih.gov/38936498/"
+      ],
+      [
+        "Open full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/0dd88c66-4bee-4a46-86ee-a6e4ac44849e/content"
+      ]
+    ],
+    "id": 3,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Toms Creek",
+    "site": "Toms Creek, near Blacksburg: five study sites pooled across two sampling seasons; semi-rural stream. Not a New River mainstem measurement.",
+    "period": "March 6–7 and May 15–18, 2023",
+    "years": [
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Mean suspected microplastic concentration, pooled across seasons (rounded as in the published abstract)",
+    "value": "9.9 particles/L",
+    "unit": "particles/L",
+    "method": "Composite samples from five sites per stream in winter and spring; density separation and peroxide digestion; visual particle identification with subset micro-Raman characterization. Reported means represent sampled sites and dates.",
+    "methods": {
+      "samplingVolume": "250 mL surface-water composites and 100 g sediment composites collected per site.",
+      "sizeRange": "63 µm sieve used during extraction; filtration onto 0.45 µm filters. The filter pore size is not the effective lower particle-size cutoff.",
+      "identification": "Stereomicroscope identification of suspected particles; Nile red on a subset of filters and micro-Raman on a randomly selected particle subset. Not every counted particle was individually polymer-confirmed.",
+      "qualityChecks": "Pre-cleaned glass containers, filtered reagents, covered samples and cotton lab coats. Mean procedural blanks: 1 particle for water and 1.25 particles for sediment; authors subtracted matrix-specific average blank counts."
+    },
+    "source": "Gray et al. (2024), Environmental Research.",
+    "citation": "Gray, A., Mayer, K., Gore, B., Gaesser, M., & Ferguson, N. (2024). Microplastic burden in native (Cambarus appalachiensis) and non-native (Faxonius cristavarius) crayfish along semi-rural and urban streams in southwest Virginia, USA. Environmental Research, 258, 119494. https://doi.org/10.1016/j.envres.2024.119494",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Study abstract",
+        "https://pubmed.ncbi.nlm.nih.gov/38936498/"
+      ],
+      [
+        "Open full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/0dd88c66-4bee-4a46-86ee-a6e4ac44849e/content"
+      ]
+    ],
+    "id": 4,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Toms Creek",
+    "site": "Toms Creek, near Blacksburg: five study sites pooled across two sampling seasons; semi-rural stream. Not a New River mainstem measurement.",
+    "period": "March 6–7 and May 15–18, 2023",
+    "years": [
+      "2023"
+    ],
+    "matrix": "Sediment",
+    "metric": "Mean suspected microplastic concentration, pooled across seasons (rounded as in the published abstract)",
+    "value": "139 particles/kg",
+    "unit": "particles/kg",
+    "method": "Composite samples from five sites per stream in winter and spring; density separation and peroxide digestion; visual particle identification with subset micro-Raman characterization. Reported means represent sampled sites and dates.",
+    "methods": {
+      "samplingVolume": "250 mL surface-water composites and 100 g sediment composites collected per site.",
+      "sizeRange": "63 µm sieve used during extraction; filtration onto 0.45 µm filters. The filter pore size is not the effective lower particle-size cutoff.",
+      "identification": "Stereomicroscope identification of suspected particles; Nile red on a subset of filters and micro-Raman on a randomly selected particle subset. Not every counted particle was individually polymer-confirmed.",
+      "qualityChecks": "Pre-cleaned glass containers, filtered reagents, covered samples and cotton lab coats. Mean procedural blanks: 1 particle for water and 1.25 particles for sediment; authors subtracted matrix-specific average blank counts."
+    },
+    "source": "Gray et al. (2024), Environmental Research.",
+    "citation": "Gray, A., Mayer, K., Gore, B., Gaesser, M., & Ferguson, N. (2024). Microplastic burden in native (Cambarus appalachiensis) and non-native (Faxonius cristavarius) crayfish along semi-rural and urban streams in southwest Virginia, USA. Environmental Research, 258, 119494. https://doi.org/10.1016/j.envres.2024.119494",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Study abstract",
+        "https://pubmed.ncbi.nlm.nih.gov/38936498/"
+      ],
+      [
+        "Open full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/0dd88c66-4bee-4a46-86ee-a6e4ac44849e/content"
+      ]
+    ],
+    "id": 5,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "New River",
+    "site": "Kentland Farm — New River, Virginia; site-specific results.",
+    "period": "September 2023–September 2024",
+    "years": [
+      "2023",
+      "2024"
+    ],
+    "matrix": "Water",
+    "metric": "Mean ± standard error; 68 samples; observed range 10–289 particles/L",
+    "value": "56.4 ± 6.6 particles/L",
+    "unit": "particles/L",
+    "method": "Measured suspected-particle counts, blank-adjusted; not satellite-model predictions.",
+    "methods": {
+      "samplingVolume": "1 L surface grab, upper 10 cm.",
+      "sizeRange": "63 µm sieve; fibers >300 µm long; fragments ≥100 µm wide.",
+      "identification": "Microscopy; Raman tested 267/4,405 suspected particles across the study. Not all counts are polymer-confirmed.",
+      "qualityChecks": "HEPA filtration, cleaned glassware and procedural blanks (16.9 ± 2.15 particles/blank; mean ± SE, n=8); results blank-adjusted."
+    },
+    "source": "Rodriguez Sequeira (2025), Virginia Tech master’s thesis.",
+    "citation": "Rodriguez Sequeira, L. (2025). Estimating microplastic concentrations in surface water using satellite-based turbidity measurements: a case study on the New River, VA [Master’s thesis, Virginia Tech].",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read thesis",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/6f7bf484-46a3-42fa-bb97-5bb96a7be2cb/content"
+      ]
+    ],
+    "id": 6,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  },
+  {
+    "state": "Virginia",
+    "river": "New River",
+    "site": "Radford Municipal Park — New River, Virginia; site-specific results.",
+    "period": "Winter and spring within the September 2023–September 2024 study; exact site dates not extracted",
+    "years": [
+      "2023",
+      "2024"
+    ],
+    "matrix": "Water",
+    "metric": "Mean ± standard error; 27 samples; observed range 7–163 particles/L",
+    "value": "75.3 ± 7.8 particles/L",
+    "unit": "particles/L",
+    "method": "Measured suspected-particle counts, blank-adjusted; not satellite-model predictions.",
+    "methods": {
+      "samplingVolume": "1 L surface grab, upper 10 cm.",
+      "sizeRange": "63 µm sieve; fibers >300 µm long; fragments ≥100 µm wide.",
+      "identification": "Microscopy; Raman tested 267/4,405 suspected particles across the study. Not all counts are polymer-confirmed.",
+      "qualityChecks": "HEPA filtration, cleaned glassware and procedural blanks (16.9 ± 2.15 particles/blank; mean ± SE, n=8); results blank-adjusted."
+    },
+    "source": "Rodriguez Sequeira (2025), Virginia Tech master’s thesis.",
+    "citation": "Rodriguez Sequeira, L. (2025). Estimating microplastic concentrations in surface water using satellite-based turbidity measurements: a case study on the New River, VA [Master’s thesis, Virginia Tech].",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read thesis",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/6f7bf484-46a3-42fa-bb97-5bb96a7be2cb/content"
+      ]
+    ],
+    "id": 7,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  },
+  {
+    "state": "Virginia",
+    "river": "James River",
+    "site": "James River watershed — seven state-park water bodies: Douthat, Natural Bridge, Holliday Lake, James River, Powhatan, Pocahontas and Chippokes Plantation. Combined watershed scope; not mainstem-only.",
+    "period": "23 October–4 December 2022; published 2024",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "Range across sampled park water bodies; reported mean 8.33 ± 1.39 particles/L (uncertainty definition not verified)",
+    "value": "0–26.5 particles/L",
+    "unit": "particles/L",
+    "method": "One-time surface-water grab sampling; visual microscopy. FTIR attempts did not produce successful polymer identifications.",
+    "methods": {
+      "samplingVolume": "About 10 L collected per park in three glass jars. Processed 6 L per park, except Natural Bridge (2 L).",
+      "sizeRange": "0.05 mm sieve; reported size classes 0.25–0.5, 0.5–1 and 1–5 mm.",
+      "identification": "Visual microscopy; FTIR attempted on six fibers above 2 mm without successful identification. Treat counts as visually identified particles.",
+      "qualityChecks": "Rinsed glass/metal equipment, covered samples and procedural blanks; two blanks per analysis."
+    },
+    "source": "Kotany, Lei & Gervasio (2024), Water, Air, & Soil Pollution.",
+    "citation": "Kotany, K., Lei, L., & Gervasio, M. (2024). Spatial Distribution and Characterization of Microplastics in the State Parks’ Water Bodies within A Large-scale Watershed in the U.S.A. Water, Air, & Soil Pollution, 235, 549. https://doi.org/10.1007/s11270-024-07353-5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Publisher abstract",
+        "https://link.springer.com/article/10.1007/s11270-024-07353-5"
+      ],
+      [
+        "Author-provided full text",
+        "https://www.researchgate.net/publication/382491289"
+      ]
+    ],
+    "id": 8,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Holliday Lake",
+    "site": "Holliday Lake State Park — lake within the James River watershed; not James River mainstem.",
+    "period": "23 October–4 December 2022; published 2024",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean ± standard error (Figure 7); visually identified particles",
+    "value": "10.0 ± 2.3 particles/L",
+    "unit": "particles/L",
+    "method": "One-time surface-water grab sampling; visual microscopy. FTIR attempts did not produce successful polymer identifications.",
+    "methods": {
+      "samplingVolume": "About 10 L collected per park in three glass jars. Processed 6 L per park, except Natural Bridge (2 L).",
+      "sizeRange": "0.05 mm sieve; reported size classes 0.25–0.5, 0.5–1 and 1–5 mm.",
+      "identification": "Visual microscopy; FTIR attempted on six fibers above 2 mm without successful identification. Treat counts as visually identified particles.",
+      "qualityChecks": "Rinsed glass/metal equipment, covered samples and procedural blanks; two blanks per analysis."
+    },
+    "source": "Kotany, Lei & Gervasio (2024), Water, Air, & Soil Pollution.",
+    "citation": "Kotany, K., Lei, L., & Gervasio, M. (2024). Spatial Distribution and Characterization of Microplastics in the State Parks’ Water Bodies within A Large-scale Watershed in the U.S.A. Water, Air, & Soil Pollution, 235, 549. https://doi.org/10.1007/s11270-024-07353-5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Publisher abstract",
+        "https://link.springer.com/article/10.1007/s11270-024-07353-5"
+      ],
+      [
+        "Author-provided full text",
+        "https://www.researchgate.net/publication/382491289"
+      ]
+    ],
+    "id": 9,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Pocahontas State Park lake",
+    "site": "Lake sampled at Pocahontas State Park, James River watershed. Specific lake name and coordinates not verified; not James River mainstem.",
+    "period": "23 October–4 December 2022; published 2024",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean ± standard error (Figure 7); visually identified particles",
+    "value": "6.3 ± 1.8 particles/L",
+    "unit": "particles/L",
+    "method": "One-time surface-water grab sampling; visual microscopy. FTIR attempts did not produce successful polymer identifications.",
+    "methods": {
+      "samplingVolume": "About 10 L collected per park in three glass jars. Processed 6 L per park, except Natural Bridge (2 L).",
+      "sizeRange": "0.05 mm sieve; reported size classes 0.25–0.5, 0.5–1 and 1–5 mm.",
+      "identification": "Visual microscopy; FTIR attempted on six fibers above 2 mm without successful identification. Treat counts as visually identified particles.",
+      "qualityChecks": "Rinsed glass/metal equipment, covered samples and procedural blanks; two blanks per analysis."
+    },
+    "source": "Kotany, Lei & Gervasio (2024), Water, Air, & Soil Pollution.",
+    "citation": "Kotany, K., Lei, L., & Gervasio, M. (2024). Spatial Distribution and Characterization of Microplastics in the State Parks’ Water Bodies within A Large-scale Watershed in the U.S.A. Water, Air, & Soil Pollution, 235, 549. https://doi.org/10.1007/s11270-024-07353-5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Publisher abstract",
+        "https://link.springer.com/article/10.1007/s11270-024-07353-5"
+      ],
+      [
+        "Author-provided full text",
+        "https://www.researchgate.net/publication/382491289"
+      ]
+    ],
+    "id": 10,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "James River",
+    "site": "James River State Park — James River mainstem; bank-edge sampling. Exact coordinates not verified.",
+    "period": "23 October–4 December 2022; published 2024",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean ± standard error (Figure 7); not a river-wide range",
+    "value": "20.0 ± 3.4 particles/L",
+    "unit": "particles/L",
+    "method": "One-time surface-water grab sampling; visual microscopy. FTIR attempts did not produce successful polymer identifications.",
+    "methods": {
+      "samplingVolume": "About 10 L collected per park in three glass jars. Processed 6 L per park, except Natural Bridge (2 L).",
+      "sizeRange": "0.05 mm sieve; reported size classes 0.25–0.5, 0.5–1 and 1–5 mm.",
+      "identification": "Visual microscopy; FTIR attempted on six fibers above 2 mm without successful identification. Treat counts as visually identified particles.",
+      "qualityChecks": "Rinsed glass/metal equipment, covered samples and procedural blanks; two blanks per analysis."
+    },
+    "source": "Kotany, Lei & Gervasio (2024), Water, Air, & Soil Pollution.",
+    "citation": "Kotany, K., Lei, L., & Gervasio, M. (2024). Spatial Distribution and Characterization of Microplastics in the State Parks’ Water Bodies within A Large-scale Watershed in the U.S.A. Water, Air, & Soil Pollution, 235, 549. https://doi.org/10.1007/s11270-024-07353-5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Publisher abstract",
+        "https://link.springer.com/article/10.1007/s11270-024-07353-5"
+      ],
+      [
+        "Author-provided full text",
+        "https://www.researchgate.net/publication/382491289"
+      ]
+    ],
+    "id": 11,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "James River",
+    "site": "Powhatan State Park — James River mainstem; bank-edge sampling. Exact coordinates not verified.",
+    "period": "23 October–4 December 2022; published 2024",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean ± standard error (Figure 7); not a river-wide range",
+    "value": "11.8 ± 1.3 particles/L",
+    "unit": "particles/L",
+    "method": "One-time surface-water grab sampling; visual microscopy. FTIR attempts did not produce successful polymer identifications.",
+    "methods": {
+      "samplingVolume": "About 10 L collected per park in three glass jars. Processed 6 L per park, except Natural Bridge (2 L).",
+      "sizeRange": "0.05 mm sieve; reported size classes 0.25–0.5, 0.5–1 and 1–5 mm.",
+      "identification": "Visual microscopy; FTIR attempted on six fibers above 2 mm without successful identification. Treat counts as visually identified particles.",
+      "qualityChecks": "Rinsed glass/metal equipment, covered samples and procedural blanks; two blanks per analysis."
+    },
+    "source": "Kotany, Lei & Gervasio (2024), Water, Air, & Soil Pollution.",
+    "citation": "Kotany, K., Lei, L., & Gervasio, M. (2024). Spatial Distribution and Characterization of Microplastics in the State Parks’ Water Bodies within A Large-scale Watershed in the U.S.A. Water, Air, & Soil Pollution, 235, 549. https://doi.org/10.1007/s11270-024-07353-5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Publisher abstract",
+        "https://link.springer.com/article/10.1007/s11270-024-07353-5"
+      ],
+      [
+        "Author-provided full text",
+        "https://www.researchgate.net/publication/382491289"
+      ]
+    ],
+    "id": 12,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "York River",
+    "site": "York River estuary, Virginia — eastern oyster (Crassostrea virginica) soft tissue; not river water.",
+    "period": "Summer 2020",
+    "years": [
+      "2020"
+    ],
+    "matrix": "Biota",
+    "metric": "Reported microplastic abundance per gram of oyster soft tissue",
+    "value": "6.7 particles/g tissue",
+    "unit": "particles/g tissue",
+    "method": "Oyster tissue digestion, salt separation and filtration; microscopy-based particle characterization. No conversion to water concentration.",
+    "methods": {
+      "samplingVolume": "144 oysters across three Virginia sites in total; tissue mass used for normalization.",
+      "sizeRange": "Reported sizes: fibers 110–2300 µm; fragments 14–1280 µm; beads 6–282 µm. Filter pore size 0.45 µm is not an analytical cutoff.",
+      "identification": "Microscopy for color and size; study also evaluates digestion effects with Raman. Individual polymer confirmation of every field-counted particle is not established here.",
+      "qualityChecks": "Digestion recovery experiments reported; field-sample blank correction not verified."
+    },
+    "source": "Aung, Batish & Ovissipour (2022), Toxics.",
+    "citation": "Aung, T., Batish, I., & Ovissipour, R. (2022). Prevalence of Microplastics in the Eastern Oyster Crassostrea virginica in the Chesapeake Bay: The Impact of Different Digestion Methods on Microplastic Properties. Toxics, 10(1), 29. https://doi.org/10.3390/toxics10010029",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Full study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8777933/"
+      ],
+      [
+        "University full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/fea6fda5-c45e-471d-bca0-2131c9a8c4fc/content"
+      ]
+    ],
+    "id": 13,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "James River",
+    "site": "James River estuary, Virginia — eastern oyster (Crassostrea virginica) soft tissue; not river water.",
+    "period": "Summer 2020",
+    "years": [
+      "2020"
+    ],
+    "matrix": "Biota",
+    "metric": "Reported microplastic abundance per gram of oyster soft tissue",
+    "value": "7 particles/g tissue",
+    "unit": "particles/g tissue",
+    "method": "Oyster tissue digestion, salt separation and filtration; microscopy-based particle characterization. No conversion to water concentration.",
+    "methods": {
+      "samplingVolume": "144 oysters across three Virginia sites in total; tissue mass used for normalization.",
+      "sizeRange": "Reported sizes: fibers 110–2300 µm; fragments 14–1280 µm; beads 6–282 µm. Filter pore size 0.45 µm is not an analytical cutoff.",
+      "identification": "Microscopy for color and size; study also evaluates digestion effects with Raman. Individual polymer confirmation of every field-counted particle is not established here.",
+      "qualityChecks": "Digestion recovery experiments reported; field-sample blank correction not verified."
+    },
+    "source": "Aung, Batish & Ovissipour (2022), Toxics.",
+    "citation": "Aung, T., Batish, I., & Ovissipour, R. (2022). Prevalence of Microplastics in the Eastern Oyster Crassostrea virginica in the Chesapeake Bay: The Impact of Different Digestion Methods on Microplastic Properties. Toxics, 10(1), 29. https://doi.org/10.3390/toxics10010029",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Full study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8777933/"
+      ],
+      [
+        "University full text",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/fea6fda5-c45e-471d-bca0-2131c9a8c4fc/content"
+      ]
+    ],
+    "id": 14,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Virginia",
+    "river": "Elizabeth River",
+    "site": "Old Dominion University Sailing Center, Norfolk; environmental surface-water tows.",
+    "period": "June–November 2015; published 2020",
+    "years": [
+      "2015"
+    ],
+    "matrix": "Water",
+    "metric": "Reported mean abundance of putative plastic pieces; not a confirmed <5 mm-only concentration",
+    "value": "Approximately 0.07 pieces/m³",
+    "unit": "pieces/m³",
+    "method": "25 net tows (80 µm mesh, 30 cm opening, 100 m each); fibers excluded.",
+    "methods": {
+      "samplingVolume": "Approximately 707,000 L estimated by net geometry and tow distance.",
+      "sizeRange": "Recovered pieces 0.14–8.62 mm; two exceeded 5 mm. Preserve the published mixed-size result.",
+      "identification": "51 suspected pieces; ATR-FTIR examined 23. Seventeen were identified, including nonplastic materials; six unresolved.",
+      "qualityChecks": "Subset confirmation only. The reported abundance is not a fully polymer-confirmed microplastic count."
+    },
+    "source": "Laverty et al. (2020), PLOS ONE.",
+    "citation": "Laverty, A. L., Primpke, S., Lorenz, C., Gerdts, G., & Dobbs, F. C. (2020). Bacterial biofilms colonizing plastics in estuarine waters, with an emphasis on Vibrio spp. and their antibacterial resistance. PLOS ONE, 15(8), e0237704. https://doi.org/10.1371/journal.pone.0237704",
+    "latitude": 36.88583,
+    "longitude": -76.318514,
+    "coordinateSource": "Laverty et al. (2020), Materials and methods: environmental samples.",
+    "links": [
+      [
+        "Full paper",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237704"
+      ]
+    ],
+    "id": 15,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Source type not classified"
+  },
+  {
+    "state": "Virginia",
+    "river": "Occoquan River",
+    "site": "Northern Virginia; exact sampling location unverified.",
+    "period": "Sampling dates unverified; abstract published 2021",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Student conference abstract; source availability limits verification",
+    "value": "Concentration pending source verification",
+    "unit": "Not applicable",
+    "method": "Indexed VJAS abstract describes water filtration and soil oil separation. Source PDF returned unavailable during this update; quantitative results withheld pending direct verification.",
+    "methods": {
+      "samplingVolume": "Not directly verified.",
+      "sizeRange": "Not directly verified.",
+      "identification": "Abstract describes visual examination; polymer confirmation not verified.",
+      "qualityChecks": "Blanks, recovery and sampling dates unverified. Student conference evidence, separate from journal measurements."
+    },
+    "source": "Raichura, Bhakthan & Rahman (2021), Virginia Junior Academy of Science proceedings, p. 216; indexed abstract only.",
+    "citation": "Raichura, P., Bhakthan, V., & Rahman, M. (2021). The Study of Microplastic Concentrations of Soil and Water from Northern Virginia’s Freshwater Bodies and their Effect on the Growth of Persicaria punctata. Virginia Junior Academy of Science proceedings, p. 216. Governor’s School @Innovation Park. Source PDF currently unavailable.",
+    "latitude": null,
+    "longitude": null,
+    "links": [],
+    "id": 16,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Student conference abstract — source verification pending"
+  },
+  {
+    "state": "Virginia",
+    "river": "Potomac River",
+    "site": "Belle Haven, Virginia; paired study with Georgetown, Washington, D.C.",
+    "period": "Winter 2025; published 2026",
+    "years": [
+      "2025"
+    ],
+    "matrix": "Sediment",
+    "metric": "Study identified; concentration not verified",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Winter 2025 sediment sampling; visual microscopy and SEM-EDS. Suspected particles, without spectroscopic polymer confirmation. Counts are not entered as concentrations.",
+    "methods": {
+      "samplingVolume": "Not verified from the accessible source.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "Consult original study; no fully verified concentration entered.",
+      "qualityChecks": "Source scope preserved; no results borrowed from another river or region."
+    },
+    "source": "Johnston, Balestra & Brothers (2026), conference supplement.",
+    "citation": "Johnston, H., Balestra, B., & Brothers, A. (2026). Urban Pollution Across State Lines: Metal-Microplastic Interactions and Downstream Contamination in Potomac River Sediments. Microscopy and Microanalysis, 32(Supplement_1), ozag053.291. https://doi.org/10.1093/mam/ozag053.291",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://academic.oup.com/mam/article/32/Supplement_1/ozag053.291/8743331"
+      ]
+    ],
+    "id": 17,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Conference supplement"
+  },
+  {
+    "state": "Virginia",
+    "river": "Rappahannock River",
+    "site": "Upstream/downstream of a wastewater treatment outfall; exact sites pending full-text review.",
+    "period": "Sampling dates not verified",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Study identified; concentration not verified",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "University abstract reports water and sediment comparisons; downstream sediment had greater abundance. Numerical site concentrations and methods need full-text review.",
+    "methods": {
+      "samplingVolume": "Not verified from the accessible source.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "Consult original study; no fully verified concentration entered.",
+      "qualityChecks": "Source scope preserved; no results borrowed from another river or region."
+    },
+    "source": "Duong (2020), university honors/capstone research.",
+    "citation": "Duong, T.-B. (2020). Determination of Distribution of Microplastics in Rappahannock River, VA, and Toxicity of Polyethylene Microplastics with Interaction of Methoxychlor on Daphnia magna. Departmental Honors & Graduate Capstone Projects, 347. University of Mary Washington.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://scholar.umw.edu/student_research/347/"
+      ]
+    ],
+    "id": 18,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "University honors/capstone research"
+  },
+  {
+    "state": "Virginia",
+    "river": "Roanoke River",
+    "site": "Virginia reach; exact locations pending original-paper verification.",
+    "period": "Sampling dates not verified",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Study identified; concentration not verified",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Research lead: a later paper names Roanoke among the rivers studied by Christensen et al. (2020). Original river-specific measurements were not accessible; no numerical concentration entered.",
+    "methods": {
+      "samplingVolume": "Not verified from the accessible source.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "Consult original study; no fully verified concentration entered.",
+      "qualityChecks": "Source scope preserved; no results borrowed from another river or region."
+    },
+    "source": "Christensen et al. (2020), original-paper research lead.",
+    "citation": "Christensen, N. D., Wisinger, C. E., Maynard, L. A., Chauhan, N., Schubert, J. T., Czuba, J. A., & Barone, J. R. (2020). Transport and characterization of microplastics in inland waterways. Journal of Water Process Engineering, 38, 101640. River attribution requires original-paper verification; lead from Aung et al. (2022), https://doi.org/10.3390/toxics10010029",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://www.mdpi.com/2305-6304/10/1/29"
+      ]
+    ],
+    "id": 19,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research lead — original-paper verification pending"
+  },
+  {
+    "state": "Virginia",
+    "river": "Shenandoah River",
+    "site": "Virginia river; no verified microplastic sampling site added.",
+    "period": "Sampling dates not verified",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Regional mountain-stream and Shenandoah Valley findings cannot be assigned to the Shenandoah River mainstem without verifying individual sampling sites.",
+    "methods": {
+      "samplingVolume": "Not verified from the accessible source.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "Consult original study; no fully verified concentration entered.",
+      "qualityChecks": "Source scope preserved; no results borrowed from another river or region."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic river reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 20,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Dan River",
+    "site": "Virginia river; no verified microplastic sampling site added.",
+    "period": "Sampling dates not verified",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "The microplastic sediment paper located for a Dan River concerns China. It is excluded from this Virginia record.",
+    "methods": {
+      "samplingVolume": "Not verified from the accessible source.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "Consult original study; no fully verified concentration entered.",
+      "qualityChecks": "Source scope preserved; no results borrowed from another river or region."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic river reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 21,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Clinch River",
+    "site": "Virginia reach; no verified microplastic sampling site entered.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Targeted river-name searches did not establish a river-specific microplastic dataset. General water-quality records are geographic context only; this does not establish absence of microplastics.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "No numerical concentration, sampling coordinates or analytical method assigned without source verification."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic dataset.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 22,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Powell River",
+    "site": "Virginia reach; no verified microplastic sampling site entered.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Targeted river-name searches did not establish a river-specific microplastic dataset. General water-quality records are geographic context only; this does not establish absence of microplastics.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "No numerical concentration, sampling coordinates or analytical method assigned without source verification."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic dataset.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 23,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "South Fork Holston River",
+    "site": "Virginia reach; no verified microplastic sampling site entered.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Targeted river-name searches did not establish a river-specific microplastic dataset. General water-quality records are geographic context only; this does not establish absence of microplastics.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "No numerical concentration, sampling coordinates or analytical method assigned without source verification."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic dataset.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 24,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Rivanna River",
+    "site": "Virginia reach; no verified microplastic sampling site entered.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "Targeted river-name searches did not establish a river-specific microplastic dataset. General water-quality records are geographic context only; this does not establish absence of microplastics.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "No numerical concentration, sampling coordinates or analytical method assigned without source verification."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic dataset.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 25,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Appomattox River",
+    "site": "Virginia reach; no verified microplastic sampling site entered.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "University project report — quantitative verification pending",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "A 2018 Longwood University article reports a class project detecting microplastics in the Appomattox. The indexed university text was located, but the page could not be opened during verification. Concentration and methods remain unverified.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "No numerical concentration, sampling coordinates or analytical method assigned without source verification."
+    },
+    "source": "Longwood University project report — verification pending.",
+    "citation": "Longwood University (2018). Fresh water: help restore this precious resource. University news article; indexed text only, quantitative study details not verified.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "University project report — access may be unavailable",
+        "https://web.longwood.edu/news/2018/fresh-water-help-restore-this-precious-resource/"
+      ]
+    ],
+    "id": 26,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "University project report — verification pending"
+  },
+  {
+    "state": "Virginia",
+    "river": "Pamunkey River",
+    "site": "See source scope; no verified river-water sampling site added.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Monitoring framework — no river measurement",
+    "value": "No verified river concentration added",
+    "unit": "Not applicable",
+    "method": "Existing nutrient/sediment monitoring network; microplastics sampling is recommended, not demonstrated by this framework.",
+    "methods": {
+      "samplingVolume": "Not verified for river-specific microplastic sampling.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "See source; no verified river concentration entered.",
+      "qualityChecks": "Planning, related-facility evidence and measured environmental data are kept distinct."
+    },
+    "source": "Monitoring framework",
+    "citation": "Chesapeake Bay Program (2024). Framework for Monitoring Plastic Pollution in the Chesapeake Bay, section 3.1.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://www.chesapeakebay.net/files/documents/CBP-Microplastics-Monitoring-Framework-July-2024_2024-08-05-122635_btxf.pdf"
+      ]
+    ],
+    "id": 27,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Monitoring framework"
+  },
+  {
+    "state": "Virginia",
+    "river": "Mattaponi River",
+    "site": "See source scope; no verified river-water sampling site added.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Monitoring framework — no river measurement",
+    "value": "No verified river concentration added",
+    "unit": "Not applicable",
+    "method": "Included in the existing River Input Monitoring network discussed as infrastructure for future microplastic monitoring. No measured microplastic concentration verified.",
+    "methods": {
+      "samplingVolume": "Not verified for river-specific microplastic sampling.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "See source; no verified river concentration entered.",
+      "qualityChecks": "Planning, related-facility evidence and measured environmental data are kept distinct."
+    },
+    "source": "Monitoring framework",
+    "citation": "Chesapeake Bay Program (2024). Framework for Monitoring Plastic Pollution in the Chesapeake Bay, section 3.1.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://www.chesapeakebay.net/files/documents/CBP-Microplastics-Monitoring-Framework-July-2024_2024-08-05-122635_btxf.pdf"
+      ]
+    ],
+    "id": 28,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Monitoring framework"
+  },
+  {
+    "state": "Virginia",
+    "river": "Chickahominy River",
+    "site": "See source scope; no verified river-water sampling site added.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Biota",
+    "metric": "Active project — results not reported",
+    "value": "No verified river concentration added",
+    "unit": "Not applicable",
+    "method": "USGS identifies Chickahominy among river systems for planned blue-catfish microplastic analysis. Biota project, not a water concentration dataset.",
+    "methods": {
+      "samplingVolume": "Not verified for river-specific microplastic sampling.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "See source; no verified river concentration entered.",
+      "qualityChecks": "Planning, related-facility evidence and measured environmental data are kept distinct."
+    },
+    "source": "Agency project description",
+    "citation": "U.S. Geological Survey, Eastern Ecological Science Center (2026-08-28). Contaminants in Blue Catfish: Implications for Human, Wildlife, and Environmental Health.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://www.usgs.gov/centers/eesc/science/contaminants-blue-catfish-implications-human-wildlife-and-environmental-health"
+      ]
+    ],
+    "id": 29,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Agency project description"
+  },
+  {
+    "state": "Virginia",
+    "river": "Nansemond River",
+    "site": "See source scope; no verified river-water sampling site added.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Related facility research — not river sampling",
+    "value": "No verified river concentration added",
+    "unit": "Not applicable",
+    "method": "Microplastic studies at Nansemond WWTP SWIFT Research Center concern treatment-process water. No Nansemond River environmental concentration is assigned.",
+    "methods": {
+      "samplingVolume": "Not verified for river-specific microplastic sampling.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "See source; no verified river concentration entered.",
+      "qualityChecks": "Planning, related-facility evidence and measured environmental data are kept distinct."
+    },
+    "source": "Related treatment-facility research",
+    "citation": "Hampton Roads Regional Environmental Committee (2025-05-01). Meeting summary, item 3: Microplastics Study, pp. 1–2.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://hrpdcva.gov/AgendaCenter/ViewFile/Minutes/_05012025-1339"
+      ]
+    ],
+    "id": 30,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Related treatment-facility research"
+  },
+  {
+    "state": "Virginia",
+    "river": "Blackwater River (Chowan Basin)",
+    "site": "See source scope; no verified river-water sampling site added.",
+    "period": "Sampling dates not verified; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified river concentration added",
+    "unit": "Not applicable",
+    "method": "Virginia Chowan-basin river. No river-specific microplastic dataset established in this search; do not assign results from other Blackwater rivers.",
+    "methods": {
+      "samplingVolume": "Not verified for river-specific microplastic sampling.",
+      "sizeRange": "Not verified for this river record.",
+      "identification": "See source; no verified river concentration entered.",
+      "qualityChecks": "Planning, related-facility evidence and measured environmental data are kept distinct."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Source and scope",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 31,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Jackson River",
+    "site": "Virginia river; no verified microplastic sampling location entered.",
+    "period": "No verified sampling dates; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "River-specific searches did not establish a microplastic concentration dataset. General water-quality monitoring, fish advisories and studies of other contaminants are not used as microplastic measurements.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "Missing measurements remain missing; no concentrations, detection limits or sampling coordinates inferred."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference only",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 32,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Maury River",
+    "site": "Virginia river; no verified microplastic sampling location entered.",
+    "period": "No verified sampling dates; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "River-specific searches did not establish a microplastic concentration dataset. General water-quality monitoring, fish advisories and studies of other contaminants are not used as microplastic measurements.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "Missing measurements remain missing; no concentrations, detection limits or sampling coordinates inferred."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference only",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 33,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Meherrin River",
+    "site": "Virginia river; no verified microplastic sampling location entered.",
+    "period": "No verified sampling dates; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "River-specific searches did not establish a microplastic concentration dataset. General water-quality monitoring, fish advisories and studies of other contaminants are not used as microplastic measurements.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "Missing measurements remain missing; no concentrations, detection limits or sampling coordinates inferred."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference only",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 34,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Nottoway River",
+    "site": "Virginia river; no verified microplastic sampling location entered.",
+    "period": "No verified sampling dates; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "River-specific searches did not establish a microplastic concentration dataset. General water-quality monitoring, fish advisories and studies of other contaminants are not used as microplastic measurements.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "Missing measurements remain missing; no concentrations, detection limits or sampling coordinates inferred."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference only",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 35,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Piankatank River",
+    "site": "Virginia river; no verified microplastic sampling location entered.",
+    "period": "No verified sampling dates; research checked 28 October 2026",
+    "years": [],
+    "matrix": "Not specified",
+    "metric": "Research pending — no verified microplastic study added",
+    "value": "No verified concentration added",
+    "unit": "Not applicable",
+    "method": "River-specific searches did not establish a microplastic concentration dataset. General water-quality monitoring, fish advisories and studies of other contaminants are not used as microplastic measurements.",
+    "methods": {
+      "samplingVolume": "Not verified.",
+      "sizeRange": "Not verified.",
+      "identification": "Not verified.",
+      "qualityChecks": "Missing measurements remain missing; no concentrations, detection limits or sampling coordinates inferred."
+    },
+    "source": "Research status — no river-specific microplastic dataset verified.",
+    "citation": "Virginia Department of Wildlife Resources. Rivers & Streams. Geographic reference only; not a microplastic study.",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Virginia river directory — geographic reference only",
+        "https://dwr.virginia.gov/rivers/"
+      ]
+    ],
+    "id": 36,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Research pending — geographic reference only"
+  },
+  {
+    "state": "Virginia",
+    "river": "Potomac River",
+    "site": "Alexandria at end of King Street — shoreline; not a water sample.",
+    "period": "16 May 2022",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Shoreline",
+    "metric": "Standardized shoreline nurdle amount per 10 minutes",
+    "value": "63 pieces/10 mins",
+    "unit": "pieces/10 mins",
+    "method": "Citizen-science hand picking; one volunteer, ten minutes.",
+    "methods": {
+      "samplingVolume": "Ten-minute shoreline survey; no sampled water volume.",
+      "sizeRange": "Mesh/size cutoff not supplied in this record.",
+      "identification": "Pellets collected by hand; polymer confirmation not supplied.",
+      "qualityChecks": "NOAA harmonized record. Water-concentration field is null; standardized nurdle field used. Not convertible to pieces/L."
+    },
+    "source": "NOAA NCEI Nurdle Patrol dataset, accession 0259486.",
+    "citation": "NOAA NCEI. Nurdle Patrol dataset, accession 0259486. https://doi.org/10.25921/ccz7-mq57. Survey 2022-05-16; record OBJECTID 21342. Dataset attribution lists Tunnell et al. (2020); that is not the sampling year.",
+    "latitude": 38.804,
+    "longitude": -77.0392,
+    "coordinateSource": "NOAA record 21342",
+    "links": [
+      [
+        "NOAA dataset",
+        "https://doi.org/10.25921/ccz7-mq57"
+      ],
+      [
+        "Exact NOAA record",
+        "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=OBJECTID%3D21342&outFields=*&f=pjson"
+      ]
+    ],
+    "resultType": "other",
+    "resultLabel": "Shoreline nurdle survey — not water concentration",
+    "evidence": "NOAA harmonized citizen-science record",
+    "id": 37
+  },
+  {
+    "state": "Virginia",
+    "river": "Potomac River",
+    "site": "Alexandria -Harborside Shipyard Park — shoreline; not a water sample.",
+    "period": "16 May 2022",
+    "years": [
+      "2022"
+    ],
+    "matrix": "Shoreline",
+    "metric": "Standardized shoreline nurdle amount per 10 minutes",
+    "value": "20 pieces/10 mins",
+    "unit": "pieces/10 mins",
+    "method": "Citizen-science hand picking; one volunteer, ten minutes.",
+    "methods": {
+      "samplingVolume": "Ten-minute shoreline survey; no sampled water volume.",
+      "sizeRange": "Mesh/size cutoff not supplied in this record.",
+      "identification": "Pellets collected by hand; polymer confirmation not supplied.",
+      "qualityChecks": "NOAA harmonized record. Water-concentration field is null; standardized nurdle field used. Not convertible to pieces/L."
+    },
+    "source": "NOAA NCEI Nurdle Patrol dataset, accession 0259486.",
+    "citation": "NOAA NCEI. Nurdle Patrol dataset, accession 0259486. https://doi.org/10.25921/ccz7-mq57. Survey 2022-05-16; record OBJECTID 21343. Dataset attribution lists Tunnell et al. (2020); that is not the sampling year.",
+    "latitude": 38.7993,
+    "longitude": -77.0399,
+    "coordinateSource": "NOAA record 21343",
+    "links": [
+      [
+        "NOAA dataset",
+        "https://doi.org/10.25921/ccz7-mq57"
+      ],
+      [
+        "Exact NOAA record",
+        "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=OBJECTID%3D21343&outFields=*&f=pjson"
+      ]
+    ],
+    "resultType": "other",
+    "resultLabel": "Shoreline nurdle survey — not water concentration",
+    "evidence": "NOAA harmonized citizen-science record",
+    "id": 38
+  },
+  {
+    "recordKey": "chesapeake-2026-13",
+    "id": 39,
+    "state": "Virginia",
+    "coveragePage": "Virginia",
+    "river": "Rappahannock River",
+    "site": "Essex County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-14",
+    "id": 40,
+    "state": "Virginia",
+    "coveragePage": "Virginia",
+    "river": "James River",
+    "site": "James City County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, film. Not detected: fragments, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 0,
+      "Film": 1,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-15",
+    "id": 41,
+    "state": "Virginia",
+    "coveragePage": "Virginia",
+    "river": "York River",
+    "site": "Gloucester County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments, film. Not detected: beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 1,
+      "Beads": 0
+    }
+  }
+]

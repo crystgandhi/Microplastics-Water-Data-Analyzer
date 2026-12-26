@@ -1,0 +1,38 @@
+<section id="calculatorPanel" class="ml-panel calculator-panel" aria-labelledby="calculatorTitle" hidden>
+<h2 id="calculatorTitle" tabindex="-1">Plastic-use reduction calculator</h2>
+<p>Estimate how many single-use items your selected reusable swaps could avoid over one year.</p>
+<div class="calculator-grid">
+  <article class="calculator-item"><label for="bagsWeekly">Single-use bags used in a typical week</label><input id="bagsWeekly" type="number" min="0" step="1" value="0"><label class="swap"><input id="bagsSwap" type="checkbox"> I will use a reusable bag instead</label><label for="bagsMass">Average weight per bag (grams, optional)</label><input id="bagsMass" type="number" min="0" step="0.1" placeholder="Enter if known"></article>
+  <article class="calculator-item"><label for="bottlesWeekly">Single-use bottles used in a typical week</label><input id="bottlesWeekly" type="number" min="0" step="1" value="0"><label class="swap"><input id="bottlesSwap" type="checkbox"> I will use a refillable bottle instead</label><label for="bottlesMass">Average weight per bottle (grams, optional)</label><input id="bottlesMass" type="number" min="0" step="0.1" placeholder="Enter if known"></article>
+  <article class="calculator-item"><label for="containersWeekly">Takeaway cups or containers used in a typical week</label><input id="containersWeekly" type="number" min="0" step="1" value="0"><label class="swap"><input id="containersSwap" type="checkbox"> I will use my own cup or container</label><label for="containersMass">Average weight per item (grams, optional)</label><input id="containersMass" type="number" min="0" step="0.1" placeholder="Enter if known"></article>
+</div>
+<div class="calculator-output" aria-live="polite"><div>Estimated single-use items avoided per year</div><strong id="itemsAvoided">0 items</strong><p id="massAvoided" class="calculator-note">Add item weights to estimate plastic mass avoided.</p></div>
+<p class="calculator-note">This is an educational estimate based on your entries and 52 weeks per year. It estimates single-use items avoided through the selected swaps; it does not measure microplastic pollution, water concentrations, or microplastics removed from waterways. Mass is estimated only when you enter an average item weight. Results stay in this browser and are not saved.</p>
+<details class="particle-properties" id="laundryEstimate"><summary>Laundry microfiber release calculator</summary><p>Choose one fabric group per estimate. Cotton and wool release natural fibers. Only the polyester and nylon estimates represent synthetic plastic fibers.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px"><label>Fabric group<select id="tmFabric"><option value="165">Cotton and wool</option><option value="161" selected>Mechanically treated polyester</option><option value="27">Woven nylon</option></select></label><label>Dry load (0–30 kg)<input id="tmWeight" type="number" min="0" max="30" step="0.1" value="4"></label><label>Washes/week (0–100)<input id="tmFrequency" type="number" min="0" max="100" step="1" value="3"></label><label>Filter capture (0–100%)<input id="tmCapture" type="number" min="0" max="100" step="1" value="0"></label></div><p class="calculator-output" style="white-space:pre-line" id="tmResult" aria-live="polite"></p><button type="button" id="tmReset">Reset example</button><p><small>Study means in mg/kg per wash (± standard deviation) from <a href="https://doi.org/10.1371/journal.pone.0250346" target="_blank" rel="noopener noreferrer">Vassilenko et al. (2021)</a> are 161 ± 173 for mechanically treated polyester, 27 ± 14 for woven nylon and 165 ± 44 for cotton and wool. Actual shedding varies by garment. Annual grams = mean rate × dry kg × weekly washes × 52 ÷ 1,000. Capture is a user-defined assumption, not a validated device efficiency. Remaining mass is estimated laundry discharge before downstream wastewater treatment, not river loading.</small></p></details><details class="particle-properties"><summary>Household cleaning plastic reduction</summary>
+<form id="cleaningEstimate">
+<p>Compare your current routine with refills and reusable cloths. These estimates are separate from the weekly swaps above. Count each bottle only once.</p>
+<div class="calculator-grid">
+<article class="calculator-item">
+<label for="cleanB">Cleaning bottles per month</label><input type="number" min="0" step="1" id="cleanB" value="0" required>
+<label for="cleanP">Bottles replaced by refills (%)</label><input type="number" min="0" max="100" step="any" id="cleanP" value="0" required>
+</article>
+<article class="calculator-item">
+<label for="cleanG">Plastic per empty bottle (g)</label><input type="number" min="0" step="any" id="cleanG" placeholder="Optional">
+<label for="cleanR">Refill packaging per bottle replaced (g of plastic)</label><input type="number" min="0" step="any" id="cleanR" placeholder="Enter 0 if packaging-free">
+</article>
+<article class="calculator-item">
+<label for="cleanW">Disposable wipes per month</label><input type="number" min="0" step="1" id="cleanW" value="0" required>
+<label for="cleanC">Wipes replaced by reusable cloths (%)</label><input type="number" min="0" max="100" step="any" id="cleanC" value="0" required>
+</article></div>
+<div class="calculator-output" aria-live="polite"><div>Estimated annual change</div><strong id="cleanMass"></strong><div id="cleanCount"></div></div>
+<button type="reset">Reset cleaning estimate</button>
+<details class="particle-properties"><summary>How the estimate works</summary>
+<p>Monthly use × 12 × replacement percentage gives the annual number avoided for each item. Multiply bottles avoided by the difference between bottle and refill packaging weights to estimate plastic saved. For a refill pouch serving four bottles, divide the empty pouch weight by four.</p>
+<p>The estimate assumes you reuse an existing bottle. It excludes wipe mass, reusable cloths, washing and transport. It cannot predict microplastic concentrations in water.</p>
+<p>Background reading: Roger McFadden, <cite>The Cleaning Products Industry’s Plastic Waste Challenge</cite>, p. 2 (industry commentary). All quantities come from your entries.</p></details>
+</form>
+<script src="js/compatibility-polyfill.js"></script>
+<script src="js/cleaning.js"></script>
+</details>
+<details class="particle-properties"><summary>Environmental trade-offs of plastic alternatives</summary><p>Meng et al. (2024) found lower life-cycle greenhouse gas emissions for plastics in 15 of 16 applications examined. This does not establish lower impacts in every environmental category. Material weight, reuse frequency, manufacturing, transport and disposal influence comparisons. The calculator above estimates avoided items and mass, not greenhouse gas savings.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10867844/" target="_blank" rel="noopener">Original life-cycle assessment study</a></details>
+</section>

@@ -1,0 +1,1 @@
+document.getElementById('pvcFilter').addEventListener('change',function(){document.querySelectorAll('#pvcBars [data-pvc-group]').forEach(el=>{el.hidden=this.value!=='all'&&el.dataset.pvcGroup!==this.value;});});

@@ -1,0 +1,23 @@
+(()=>{const records=JSON.parse(document.getElementById('rdData').textContent), $=id=>document.getElementById(id), matrix=$('rdMatrix'),state=$('rdState'),river=$('rdRiver'),unit=$('rdUnit');
+const category=()=>records.filter(r=>r.matrix===matrix.value);
+function options(el,values,label){const prev=el.value;el.replaceChildren(new Option(label,''),...Array.from(new Set(values)).sort().map(v=>new Option(v,v)));if([...el.options].some(o=>o.value===prev))el.value=prev;}
+const shared=r=>['maryland-12','washington-dc-0'].includes(r.recordKey);
+const evidenceId=r=>shared(r)?'Craig-2024-Anacostia-range':'';
+function selected(){return category().filter(r=>(!state.value||r.coveragePage===state.value)&&(!river.value||r.river===river.value)&&(!unit.value||r.unit===unit.value));}
+function render(){const a=category();options(state,a.map(r=>r.coveragePage),'All research pages');const b=a.filter(r=>!state.value||r.coveragePage===state.value);options(river,b.map(r=>r.river),'All water bodies');options(unit,b.filter(r=>!river.value||r.river===river.value).map(r=>r.unit),'All original units');const found=selected();$('rdStatus').textContent=[matrix,state,river,unit].map(f=>f.selectedOptions[0].text).join(' · ')+' — '+found.length+' catalog rows · '+(found.length-Math.max(0,found.filter(shared).length-1))+' after merging known Craig duplicates. Catalog rows may summarize multiple samples.'+(found.some(shared)?' Maryland and DC share one Craig (2024) study range. Count it once.':'');
+$('rdFiltered').textContent='Filtered CSV ('+found.length+' rows)';
+$('rdAll').textContent='Entire category CSV ('+a.length+' rows)';
+$('rdFiltered').disabled=!found.length;$('rdRows').replaceChildren(...found.map(r=>{const tr=document.createElement('tr');for(const v of [r.coveragePage,r.river,r.period,r.metric,r.value]){const td=document.createElement('td');td.textContent=v;tr.append(td);}
+const td=document.createElement('td'),details=document.createElement('details'),summary=document.createElement('summary');
+summary.textContent=(shared(r)?'Shared Craig summary · ':'')+r.evidence;details.append(summary);
+for(const v of [r.recordKey+' · '+r.site,'Unit · '+r.unit,r.method,r.methods?.sizeRange,r.methods?.qualityChecks,r.citation||r.source]){if(!v)continue;const p=document.createElement('p');p.textContent=v;details.append(p);}
+for(const [name,href] of r.links||[]){if(!/^https?:[/][/]/i.test(href))continue;const a=document.createElement('a');a.href=href;a.textContent=name;a.target='_blank';a.rel='noopener noreferrer';details.append(a,document.createElement('br'));}
+td.append(details);tr.append(td);return tr;}));}
+function exportRows(a,scope){const headers=['Catalog record ID','State research page','Water body','State / study region','Result type','Evidence source type','Study site / scope','Sampling period','Sampling years','Sample type','Metric','Reported value','Original unit','Method','Sampling volume or mass','Particle size range','Identification method','Quality checks','Latitude','Longitude','Coordinate source','Full reference','Source links','Shared study summary ID'];const quote=(v,i)=>{
+if(i===18||i===19){
+ if(v==null||v==='')return '';
+ if(!/^-?\d+(?:\.\d+)?$/.test(String(v))||Math.abs(Number(v))>(i===18?90:180))throw Error('Invalid coordinate');
+ return String(Number(v));
+}
+let t=String(v??'');if(/^[=+@-]|^[\t\r]/.test(t))t="'"+t;return '"'+t.replace(/"/g,'""')+'"';};const data=a.map(r=>[r.recordKey,r.coveragePage,r.river,r.state,r.resultLabel,r.evidence,r.site,r.period,(r.years||[]).join('; '),r.matrix,r.metric,r.value,r.unit,r.method,r.methods?.samplingVolume,r.methods?.sizeRange,r.methods?.identification,r.methods?.qualityChecks,r.latitude,r.longitude,r.coordinateSource,r.citation||r.source,(r.links||[]).map(x=>x.join(': ')).join(' | '),evidenceId(r)]);const blob=new Blob(['\ufeff'+[headers,...data].map((row,n)=>row.map((v,i)=>quote(v,n?i:-1)).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='aquaplastic-'+matrix.value.toLowerCase().replace(/[^a-z]+/g,'-')+'-'+scope+'.csv';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+matrix.onchange=()=>{state.value=river.value=unit.value='';render();};state.onchange=()=>{river.value=unit.value='';render();};river.onchange=()=>{unit.value='';render();};unit.onchange=render;$('rdReset').onclick=()=>{state.value=river.value=unit.value='';render();};$('rdAll').onclick=()=>exportRows(category(),'all');$('rdFiltered').onclick=()=>exportRows(selected(),'filtered');render();})();

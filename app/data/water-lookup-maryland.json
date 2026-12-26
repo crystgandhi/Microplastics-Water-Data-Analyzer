@@ -1,0 +1,931 @@
+[
+  {
+    "river": "Patapsco River",
+    "site": "Chesapeake Bay estuary reach of the Patapsco River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Surface mass density",
+    "value": "10.6–238.1 g/km²",
+    "unit": "g/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 0,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Patapsco River",
+    "site": "Chesapeake Bay estuary reach of the Patapsco River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Particle abundance",
+    "value": "59,782–297,927 particles/km²",
+    "unit": "particles/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 1,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Magothy River",
+    "site": "Chesapeake Bay estuary reach of the Magothy River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Surface mass density",
+    "value": "5.2–245.7 g/km²",
+    "unit": "g/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 2,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Magothy River",
+    "site": "Chesapeake Bay estuary reach of the Magothy River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Particle abundance",
+    "value": "36,013–259,803 particles/km²",
+    "unit": "particles/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 3,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Rhode River",
+    "site": "Chesapeake Bay estuary reach of the Rhode River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Surface mass density",
+    "value": "3.2–56.1 g/km²",
+    "unit": "g/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 4,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Rhode River",
+    "site": "Chesapeake Bay estuary reach of the Rhode River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Particle abundance",
+    "value": "18,574–131,978 particles/km²",
+    "unit": "particles/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 5,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Corsica River",
+    "site": "Chesapeake Bay estuary reach of the Corsica River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Surface mass density",
+    "value": "2.7–19.2 g/km²",
+    "unit": "g/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 6,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Corsica River",
+    "site": "Chesapeake Bay estuary reach of the Corsica River",
+    "period": "July–November 2011",
+    "years": [
+      "2011"
+    ],
+    "matrix": "Water",
+    "metric": "Particle abundance",
+    "value": "5,534–92,617 particles/km²",
+    "unit": "particles/km²",
+    "method": "Manta-net surface-water sampling; microplastics operationally defined as 0.3–5.0 mm",
+    "methods": {
+      "samplingVolume": "Not stated in the linked abstract; consult the full article.",
+      "sizeRange": "Operationally defined as 0.3–5.0 mm.",
+      "identification": "Manta-net collection is stated in the abstract; particle identification details are not stated there.",
+      "qualityChecks": "Quality-control details are not stated in the linked abstract; consult the full article."
+    },
+    "source": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "citation": "Yonkos LT, Friedel EA, Perez-Reyes AC, Ghosal S, Arthur CD. Microplastics in four estuarine rivers in the Chesapeake Bay, U.S.A. Environmental Science & Technology. 2014;48(24):14195–14202. DOI: 10.1021/es5036317.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open paper record",
+        "https://pubmed.ncbi.nlm.nih.gov/25389665/"
+      ],
+      [
+        "Open full article (DOI)",
+        "https://doi.org/10.1021/es5036317"
+      ],
+      [
+        "Open range summary",
+        "https://www.usna.edu/Users/oceano/jpsmith/_files/documents/OASSaraWillis.pdf"
+      ],
+      [
+        "View Chesapeake Bay photo essay",
+        "https://www.chesapeakebay.net/news/blog/photo-essay-microplastics-in-the-chesapeake-bay"
+      ]
+    ],
+    "id": 7,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Potomac River",
+    "site": "National Harbor; separate study at 18 tidal watershed sites",
+    "period": "October 2021–October 2022; May–September 2024",
+    "years": [
+      "2021",
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "National Harbor water-column range",
+    "value": "2–66 particles/L",
+    "unit": "particles/L",
+    "method": "Water-column samples at National Harbor; separate 2024 study used 1-L bulk surface-water samples at 18 tidal-watershed sites.",
+    "methods": {
+      "samplingVolume": "National Harbor: 1-L glass-jar samples. 2025 source-tracking study: 1-L bulk samples.",
+      "sizeRange": "National Harbor: no operational cutoff stated in this app record; 0.45 μm-pore filters were used. 2025 study: 100 μm sieve; observed particles 154 μm–11.53 mm.",
+      "identification": "National Harbor: visual microscope identification using stated criteria. 2025 study: visual microscopy at 120×, followed by Raman spectroscopy for polymer identification.",
+      "qualityChecks": "National Harbor: glass/metal equipment, foil covers, method blanks, and blank correction. 2025 study: field blanks each event, duplicate samples at two sites, laboratory blank/recovery checks, and QAPP data review."
+    },
+    "source": "Barnes et al., freshwater biofilm and Potomac water-column study; Chesapeake Bay Program, Microplastic Source Tracking: Preliminary Investigation Data Report (2025).",
+    "citation": "Barnes, J., Balestra, B., Knee, K.L., Frederick, J.A., Landaverde, N., & Meiller, J. (2024). Freshwater algal biofilm assemblages are more effective than invertebrate assemblages at aggregating microplastics. Heliyon, 10(1), e23239. https://doi.org/10.1016/j.heliyon.2023.e23239",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open National Harbor study (PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10754882/"
+      ],
+      [
+        "Open 2025 Potomac report",
+        "https://www.chesapeakebay.net/files/20250507_Potomac-River-Microplastic-Source-Tracking-Data-Report-508-compliant_CLEAN_2.pdf"
+      ]
+    ],
+    "id": 8,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Potomac River",
+    "site": "National Harbor; separate study at 18 tidal watershed sites",
+    "period": "October 2021–October 2022; May–September 2024",
+    "years": [
+      "2021",
+      "2022"
+    ],
+    "matrix": "Water",
+    "metric": "National Harbor annual mean",
+    "value": "11 surface · 8 at 2 m particles/L",
+    "unit": "particles/L",
+    "method": "Water-column samples at National Harbor; separate 2024 study used 1-L bulk surface-water samples at 18 tidal-watershed sites.",
+    "methods": {
+      "samplingVolume": "National Harbor: 1-L glass-jar samples. 2025 source-tracking study: 1-L bulk samples.",
+      "sizeRange": "National Harbor: no operational cutoff stated in this app record; 0.45 μm-pore filters were used. 2025 study: 100 μm sieve; observed particles 154 μm–11.53 mm.",
+      "identification": "National Harbor: visual microscope identification using stated criteria. 2025 study: visual microscopy at 120×, followed by Raman spectroscopy for polymer identification.",
+      "qualityChecks": "National Harbor: glass/metal equipment, foil covers, method blanks, and blank correction. 2025 study: field blanks each event, duplicate samples at two sites, laboratory blank/recovery checks, and QAPP data review."
+    },
+    "source": "Barnes et al., freshwater biofilm and Potomac water-column study; Chesapeake Bay Program, Microplastic Source Tracking: Preliminary Investigation Data Report (2025).",
+    "citation": "Barnes, J., Balestra, B., Knee, K.L., Frederick, J.A., Landaverde, N., & Meiller, J. (2024). Freshwater algal biofilm assemblages are more effective than invertebrate assemblages at aggregating microplastics. Heliyon, 10(1), e23239. https://doi.org/10.1016/j.heliyon.2023.e23239",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open National Harbor study (PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10754882/"
+      ],
+      [
+        "Open 2025 Potomac report",
+        "https://www.chesapeakebay.net/files/20250507_Potomac-River-Microplastic-Source-Tracking-Data-Report-508-compliant_CLEAN_2.pdf"
+      ]
+    ],
+    "id": 9,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Potomac River",
+    "site": "National Harbor; separate study at 18 tidal watershed sites",
+    "period": "October 2021–October 2022; May–September 2024",
+    "years": [
+      "2024"
+    ],
+    "matrix": "Water",
+    "metric": "2024 watershed site totals",
+    "value": "5–44 particles/L",
+    "unit": "particles/L",
+    "method": "Water-column samples at National Harbor; separate 2024 study used 1-L bulk surface-water samples at 18 tidal-watershed sites.",
+    "methods": {
+      "samplingVolume": "National Harbor: 1-L glass-jar samples. 2025 source-tracking study: 1-L bulk samples.",
+      "sizeRange": "National Harbor: no operational cutoff stated in this app record; 0.45 μm-pore filters were used. 2025 study: 100 μm sieve; observed particles 154 μm–11.53 mm.",
+      "identification": "National Harbor: visual microscope identification using stated criteria. 2025 study: visual microscopy at 120×, followed by Raman spectroscopy for polymer identification.",
+      "qualityChecks": "National Harbor: glass/metal equipment, foil covers, method blanks, and blank correction. 2025 study: field blanks each event, duplicate samples at two sites, laboratory blank/recovery checks, and QAPP data review."
+    },
+    "source": "Barnes et al., freshwater biofilm and Potomac water-column study; Chesapeake Bay Program, Microplastic Source Tracking: Preliminary Investigation Data Report (2025).",
+    "citation": "Tetra Tech, Inc. (2025). Microplastic Source Tracking: Preliminary Investigation Data Report, Potomac River, Maryland. Prepared for the U.S. Environmental Protection Agency, Contract No. 86HERC23F0271.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open National Harbor study (PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10754882/"
+      ],
+      [
+        "Open 2025 Potomac report",
+        "https://www.chesapeakebay.net/files/20250507_Potomac-River-Microplastic-Source-Tracking-Data-Report-508-compliant_CLEAN_2.pdf"
+      ]
+    ],
+    "id": 10,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Technical report (preliminary)"
+  },
+  {
+    "river": "Patuxent River",
+    "site": "Jug Bay Wetlands Sanctuary",
+    "period": "Sampling dates not stated in thesis abstract; thesis published 2024",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Water microplastic abundance",
+    "value": "4.81–6.60 particles/L",
+    "unit": "particles/L",
+    "method": "Water samples were filtered and counted for microplastics; see thesis for full method and sampling details.",
+    "methods": {
+      "samplingVolume": "Not stated in the app's source summary; see thesis.",
+      "sizeRange": "Not stated in the app's source summary; see thesis.",
+      "identification": "Filtering and counting are noted in the current summary; identification technique is not specified there.",
+      "qualityChecks": "Not stated in the app's source summary; see thesis."
+    },
+    "source": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "citation": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open American University thesis record",
+        "https://aura.american.edu/articles/thesis/MICROPLASTIC_AND_MICROBEAD_ABUNDANCE_IN_FRESHWATER_SYSTEMS_A_CASE_STUDY_OF_THE_ANACOSTIA_AND_PATUXENT_RIVERS/25843828"
+      ]
+    ],
+    "id": 11,
+    "state": "Maryland",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  },
+  {
+    "river": "Anacostia River watershed",
+    "site": "Multiple watershed sample sites; see thesis for site-level details",
+    "period": "Sample dates vary by site; thesis published 2024",
+    "years": [],
+    "matrix": "Sediment",
+    "metric": "Sediment microplastics",
+    "value": "41.1–433.9 particles/kg",
+    "unit": "particles/kg",
+    "method": "Sediment samples were analyzed for microplastics and glass microbeads; consult the thesis for site-level details.",
+    "methods": {
+      "samplingVolume": "Not applicable to sediment; sample mass details are not in the app's source summary.",
+      "sizeRange": "Not stated in the app's source summary; see thesis.",
+      "identification": "Not stated in the app's source summary; see thesis.",
+      "qualityChecks": "Not stated in the app's source summary; see thesis."
+    },
+    "source": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "citation": "Craig, J. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers [Master's thesis, American University].",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open American University thesis record",
+        "https://aura.american.edu/articles/thesis/MICROPLASTIC_AND_MICROBEAD_ABUNDANCE_IN_FRESHWATER_SYSTEMS_A_CASE_STUDY_OF_THE_ANACOSTIA_AND_PATUXENT_RIVERS/25843828"
+      ]
+    ],
+    "id": 12,
+    "state": "Maryland / Washington, D.C.",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  },
+  {
+    "river": "Anacostia River watershed",
+    "site": "Multiple watershed sample sites; see thesis for site-level details",
+    "period": "Sample dates vary by site; thesis published 2024",
+    "years": [],
+    "matrix": "Sediment",
+    "metric": "Glass microbeads",
+    "value": "51.9–5,008.1 beads/kg",
+    "unit": "beads/kg",
+    "method": "Sediment samples were analyzed for microplastics and glass microbeads; consult the thesis for site-level details.",
+    "methods": {
+      "samplingVolume": "Not applicable to sediment; sample mass details are not in the app's source summary.",
+      "sizeRange": "Not stated in the app's source summary; see thesis.",
+      "identification": "Not stated in the app's source summary; see thesis.",
+      "qualityChecks": "Not stated in the app's source summary; see thesis."
+    },
+    "source": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "citation": "Craig, J. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers [Master's thesis, American University].",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open American University thesis record",
+        "https://aura.american.edu/articles/thesis/MICROPLASTIC_AND_MICROBEAD_ABUNDANCE_IN_FRESHWATER_SYSTEMS_A_CASE_STUDY_OF_THE_ANACOSTIA_AND_PATUXENT_RIVERS/25843828"
+      ]
+    ],
+    "id": 13,
+    "state": "Maryland / Washington, D.C.",
+    "resultType": "other",
+    "resultLabel": "Other particle measurement (glass microbeads)",
+    "evidence": "Thesis"
+  },
+  {
+    "state": "Maryland",
+    "river": "Patuxent River",
+    "site": "Chrysaora chesapeakei jellyfish collected from the Patuxent River, Maryland; biological samples, not river-water samples.",
+    "period": "Sampling dates not verified in this app; published 2025",
+    "years": [],
+    "matrix": "Biota",
+    "metric": "Associated contaminants on microplastics extracted from jellyfish",
+    "value": "Qualitative identification; no water concentration recorded",
+    "unit": "Not applicable",
+    "method": "Raman spectroscopy with spectral-library matching; see full paper for interpretation and confirmation limits.",
+    "methods": {
+      "samplingVolume": "Organism samples; sample number and tissue mass not verified here.",
+      "sizeRange": "Not verified in this app.",
+      "identification": "Raman spectral assignments for material extracted from jellyfish; contaminant assignments should be interpreted with the paper's limitations.",
+      "qualityChecks": "Blank, recovery and identification-confirmation details not verified in this app."
+    },
+    "source": "Smith et al. (2025), Microplastics; biota study.",
+    "citation": "Smith, C. A., Drichko, N., Lorenzo, M., & Pramanik, S. (2025). Contaminants of emerging concern on microplastics found in the Chrysaora chesapeakei of the Patuxent River, Chesapeake Bay, MD. Microplastics, 4(2), 32. https://doi.org/10.3390/microplastics4020032",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read biota study",
+        "https://doi.org/10.3390/microplastics4020032"
+      ]
+    ],
+    "id": 14,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "Maryland",
+    "river": "Choptank River",
+    "site": "Three transects × west marsh, channel and east marsh; seasonal data combined.",
+    "period": "2022–2023 sampling; published 2026",
+    "years": [
+      "2022",
+      "2023"
+    ],
+    "metric": "Derived range of nine site means; not a sample minimum–maximum",
+    "method": "Nile Red screening and ImageJ; polymer confirmation not reported.",
+    "methods": {
+      "samplingVolume": "Water: geometric net volume. Sediment: mass-normalized.",
+      "sizeRange": "63 µm sampling cutoff.",
+      "identification": "Fluorescence screening.",
+      "qualityChecks": "Field/lab blanks; outliers removed. Screening limitations apply."
+    },
+    "source": "Burns, Pierson & Nardin (2026), Tables 4 and 6.",
+    "citation": "Burns, K., Pierson, J., & Nardin, W. (2026). Quantifying microplastics in water and sediment along river-marsh transects in the Choptank River. Estuarine, Coastal and Shelf Science, 339, 109971. https://doi.org/10.1016/j.ecss.2026.109971",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "NOAA accepted manuscript",
+        "https://repository.library.noaa.gov/view/noaa/74358/noaa_74358_DS1.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.1016/j.ecss.2026.109971"
+      ]
+    ],
+    "resultType": "concentration",
+    "resultLabel": "Screened-particle concentration — range of site means",
+    "evidence": "Journal article; NOAA-hosted accepted manuscript",
+    "matrix": "Water",
+    "value": "0.19–3.37 pieces/L",
+    "unit": "pieces/L",
+    "id": 15
+  },
+  {
+    "state": "Maryland",
+    "river": "Choptank River",
+    "site": "Three transects × west marsh, channel and east marsh; seasonal data combined.",
+    "period": "2022–2023 sampling; published 2026",
+    "years": [
+      "2022",
+      "2023"
+    ],
+    "metric": "Derived range of nine site means; not a sample minimum–maximum",
+    "method": "Nile Red screening and ImageJ; polymer confirmation not reported.",
+    "methods": {
+      "samplingVolume": "Water: geometric net volume. Sediment: mass-normalized.",
+      "sizeRange": "63 µm sampling cutoff.",
+      "identification": "Fluorescence screening.",
+      "qualityChecks": "Field/lab blanks; outliers removed. Screening limitations apply."
+    },
+    "source": "Burns, Pierson & Nardin (2026), Tables 4 and 6.",
+    "citation": "Burns, K., Pierson, J., & Nardin, W. (2026). Quantifying microplastics in water and sediment along river-marsh transects in the Choptank River. Estuarine, Coastal and Shelf Science, 339, 109971. https://doi.org/10.1016/j.ecss.2026.109971",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "NOAA accepted manuscript",
+        "https://repository.library.noaa.gov/view/noaa/74358/noaa_74358_DS1.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.1016/j.ecss.2026.109971"
+      ]
+    ],
+    "resultType": "concentration",
+    "resultLabel": "Screened-particle concentration — range of site means",
+    "evidence": "Journal article; NOAA-hosted accepted manuscript",
+    "matrix": "Sediment",
+    "value": "0.24–0.96 pieces/g",
+    "unit": "pieces/g",
+    "id": 16
+  },
+  {
+    "recordKey": "chesapeake-2026-03",
+    "id": 17,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Patapsco River",
+    "site": "Baltimore City",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-04",
+    "id": 18,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Choptank River",
+    "site": "Dorchester County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments, beads. Not detected: film",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 1
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-05",
+    "id": 19,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Nanticoke River",
+    "site": "Dorchester County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-06",
+    "id": 20,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Susquehanna River Mouth",
+    "site": "Harford County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  },
+  {
+    "recordKey": "chesapeake-2026-07",
+    "id": 21,
+    "state": "Maryland",
+    "coveragePage": "Maryland",
+    "river": "Chesapeake Bay",
+    "site": "Talbot County",
+    "period": "April 2024–October 2026 (survey window)",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Site screening by particle shape",
+    "value": "Detected: fibers, fragments. Not detected: film, beads",
+    "unit": "Presence / non-detection",
+    "method": "Grab sampling in glass jars followed by membrane filtration",
+    "methods": {
+      "samplingVolume": "Six samples per site. Approximately 250–500 mL filtered per sample.",
+      "sizeRange": "0.45 µm membrane pore size. Validated detection range unspecified.",
+      "identification": "Visual microscopy (36–56×) and squeeze test. Polymer identity unconfirmed.",
+      "qualityChecks": "Blanks and independent recounts reported. Site-specific dates and particle concentrations unavailable in Table 1."
+    },
+    "source": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "citation": "PennEnvironment and Environment America Research & Policy Centers (2026). Microplastics in the Chesapeake Bay Watershed, Table 1, p. 13.",
+    "links": [
+      [
+        "Survey table",
+        "https://publicinterestnetwork.org/wp-content/uploads/2026/11/Microplastics-in-the-Chesapeake-Bay-Watershed-2.pdf#page=14"
+      ],
+      [
+        "Report overview",
+        "https://environmentamerica.org/center/resources/microplastics-in-the-chesapeake-bay-watershed/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "study",
+    "resultLabel": "Qualitative occurrence",
+    "evidence": "Chesapeake watershed survey (2026)",
+    "occurrence": {
+      "Fibers": 1,
+      "Fragments": 1,
+      "Film": 0,
+      "Beads": 0
+    }
+  }
+]

@@ -1,0 +1,1 @@
+(function(){const select=document.getElementById('mpPathSelect');if(!select)return;const panels=document.querySelectorAll('#microplasticPathways .mp-path-detail');function update(){panels.forEach(p=>{p.hidden=p.dataset.path!==select.value;});}select.addEventListener('change',update);update();})();

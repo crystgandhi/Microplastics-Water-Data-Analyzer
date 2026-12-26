@@ -1,0 +1,153 @@
+<section id="harmonizationPanel" class="ml-panel" hidden><h2 id="harmonizationTitle" tabindex="-1">Particle Size Harmonization</h2><details class="particle-properties"><summary>Chesapeake size terminology · PPAT, slide 9</summary><p>The 2021 Chesapeake guide uses 1 nm to below 1 µm for nanoplastics and 1 µm through 5 mm for microplastics. Use the actual validated detection range for each study. A 0.45 µm filter does not establish detection at 0.45 µm. Site detections cannot be recounted or extrapolated without size-resolved measurements.</p></details><link rel="stylesheet" href="css/harmonization.css">
+<p class="hz-intro">Estimate concentration in a narrower size range, or recount particles if you have individual measurements.</p>
+<div class="hz-menu" role="group" aria-label="Particle size tools">
+<button type="button" id="hzNavCalculate" aria-controls="hzPageCalculate" aria-pressed="true">Calculator</button>
+<button type="button" id="hzNavSteps" aria-controls="hzPageSteps" aria-pressed="false">Calculation steps</button>
+<button type="button" id="hzNavRecount" aria-controls="hzPageRecount" aria-pressed="false">Particle recount</button>
+<button type="button" id="hzNavMass" aria-controls="hzPageMass" aria-pressed="false">Mass estimator</button>
+<button type="button" id="hzNavGuide" aria-controls="hzPageGuide" aria-pressed="false">Methods & references</button>
+</div>
+<div class="hz-page" id="hzPageCalculate" role="region" aria-labelledby="hzNavCalculate">
+<div class="hz-sheet">
+<div class="hz-heading">
+<h3>Surface-water concentration</h3>
+<button type="button" id="hzReset">Reset to Defaults</button></div>
+<span id="hzResetStatus" role="status"></span>
+<div class="hz-options">
+<label for="hzMode">Calculation mode<select id="hzMode"><option value="example">Illustrative example</option><option value="study">Documented study data</option></select></label>
+<label for="hzModel">Particle-size distribution<select id="hzModel"><option value="1.6">α = 1.6 — Illustrative assumption</option><option value="2.68">α = 2.68 — Literature reference (particle length)</option><option value="custom">Custom exponent</option></select></label></div>
+<div id="hzMetadata" hidden style="margin-top:12px">
+<label for="hzMatrix">Sample category and units</label><select id="hzMatrix"><option value="">Select documented category</option><option value="surface">Surface water — particles/m³</option><option value="other">Other or unknown</option></select>
+<label for="hzSize">Documented size definition</label><select id="hzSize"><option value="">Select size definition</option><option value="length">Particle length</option><option value="other">Other documented size metric</option></select>
+<label for="hzFitLo">Model fit minimum (µm)</label><input id="hzFitLo" type="number" step="any" min="0">
+<label for="hzFitHi">Model fit maximum (µm)</label><input id="hzFitHi" type="number" step="any" min="0">
+<label for="hzEvidence">Model reference or justification</label><input id="hzEvidence" type="text" style="width:100%">
+<label class="swap"><input id="hzConfirm" type="checkbox"> I confirm the model applies to the documented size definition and full original interval.</label></div>
+<p class="ml-muted" id="hzModelNote"></p>
+<div class="hz-ranges">
+<fieldset><legend>Concentration</legend>
+<label for="hzC">Original (particles/m³)<input id="hzC" type="number" step="any" value="45"></label>
+<label for="hzA">Power-law exponent α<input id="hzA" readonly type="number" step="any" value="1.6"></label></fieldset>
+<fieldset><legend>Original size range</legend>
+<label for="hzLo">Minimum (µm)<input id="hzLo" type="number" step="any" value="300"></label>
+<label for="hzHi">Maximum (µm)<input id="hzHi" type="number" step="any" value="5000"></label></fieldset>
+<fieldset><legend>Target size range</legend>
+<label for="hzTL">Minimum (µm)<input id="hzTL" type="number" step="any" value="355"></label>
+<label for="hzTH">Maximum (µm)
+    <input id="hzTH" type="number" step="any" value="1000">
+</label>
+</fieldset>
+<button type="button"
+    data-hz-go="Steps"
+    aria-controls="hzPageSteps"
+    style="grid-column:-2/-1;
+           width:100%;
+           background:#006f72;
+           color:white;
+           border:none;
+           border-radius:8px;
+           padding:10px;
+           font-weight:600;
+           cursor:pointer;">
+    View calculation steps →
+</button>
+</div>
+<p id="hzModeHelp" class="ml-muted">The example uses hypothetical values. Keep the target interval within the original size range.</p>
+</div>
+<div class="hz-sheet hz-results">
+<div class="hz-heading">
+<h3>Results</h3>
+<button type="button" id="aqHzReport" disabled>Download calculation report</button></div>
+<div class="calculator-output" id="hzResult" aria-live="polite"></div>
+<div id="hzVisual" class="hz-visual" hidden>
+<h3>Original vs. harmonized concentration</h3>
+<p class="ml-muted">Common zero-based scale · particles/m³</p>
+<div class="hz-row"><strong>Original input</strong>
+<div class="hz-track">
+<div id="hzOriginalBar" class="hz-bar"></div></div><output id="hzOriginalValue"></output></div>
+<div class="hz-row"><strong>Model-based estimate</strong>
+<div class="hz-track">
+<div id="hzEstimateBar" class="hz-bar hz-estimate"></div></div><output id="hzEstimateValue"></output></div>
+<h3>Modeled share of particles in the target range</h3>
+<div role="img" id="hzFraction" style="display:flex;height:22px;border-radius:8px;overflow:hidden;background:#d6e2ea">
+<div id="hzInside" style="background:#155d8c"></div></div>
+<p id="hzFractionText" class="ml-muted"></p>
+<h3>Exponent sensitivity (±10%)</h3>
+<div class="ml-scroll"><table><thead><tr><th>Assumed α</th><th>Estimated particles/m³</th></tr></thead><tbody id="hzSensitivity"></tbody></table></div></div>
+<p class="ml-muted" id="hzCaution">The sensitivity values show how the estimate changes with the exponent. They do not give a confidence interval.</p>
+<div class="hz-actions">
+<button type="button" data-hz-go="Steps" aria-controls="hzPageSteps">View calculation steps</button>
+<button type="button" id="hzCompatibility">Measurement Comparability Checker</button></div>
+<p class="ml-muted">Matching size ranges alone cannot establish comparability. Check sampling and analytical methods separately.</p></div>
+</div>
+<div class="hz-page" id="hzPageSteps" role="region" aria-labelledby="hzNavSteps" hidden>
+<p class="hz-sheet" id="hzPending" hidden>Complete the calculator inputs to see the steps for your estimate.</p>
+<div id="hzExplanation" hidden class="hz-visual" style="margin-top:16px">
+<h3>Understand the conversion — step by step</h3><p>The estimate applies an assumed size distribution to the original concentration. The ±10% calculation varies the exponent only. It is not a 95% confidence interval and does not capture sampling, recovery or identification uncertainty. Normalizing a polymer name cannot reconcile size intervals or convert a count to mass. <a href="https://doi.org/10.1021/acs.est.4c02406">Related research on harmonization and uncertainty</a></p>
+<div style="display:grid;gap:10px;margin:12px 0">
+<article class="calculator-item"><strong>1. Define the original and target ranges</strong>
+<p id="hzStep1"></p></article>
+<article class="calculator-item"><strong>2. Assume a particle-size distribution</strong>
+<p id="hzStep2"></p><p>Smaller particles are generally more abundant. The power-law model weights particle sizes accordingly; α is an assumption unless supported by measurements.</p></article>
+<article class="calculator-item"><strong>3. Calculate the correction factor</strong><p>Divide the integrated target distribution by the integrated original distribution. The unknown normalization constant cancels.</p>
+<p id="hzStep3" style="overflow-wrap:anywhere;font-family:monospace"></p></article>
+<article class="calculator-item"><strong>4. Estimate the percentage within the target range</strong>
+<p id="hzStep4"></p></article>
+<article class="calculator-item"><strong>5. Calculate the harmonized concentration</strong>
+<p id="hzStep5" style="font-weight:bold"></p>
+<p id="hzStep6"></p></article></div>
+<p class="ml-muted">This is a model-based estimate, not a new measurement. Prefer directly measured size-resolved counts whenever available. Size harmonization alone does not establish comparability.</p></div>
+</div>
+<div class="hz-page" id="hzPageRecount" role="region" aria-labelledby="hzNavRecount" hidden>
+<div class="hz-sheet" id="recount">
+<h3>Count particles in a shared size interval</h3><p>Use two complete lists of individual sizes in µm, one value per particle. Separate values with spaces, commas or new lines. Counts include both endpoints. Keep the same measured dimension and include particles outside the overlap in the original lists. This tool does not calculate concentrations.</p>
+<label>Data format<select id="sizeFormat"><option value="">Choose a format</option><option value="raw">Individual particle sizes</option><option value="bins">Size bins or summary totals</option></select></label>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px">
+<fieldset style="min-width:0"><legend>Record A</legend>
+<label>Measured dimension<select id="dimA"><option value="">Select dimension</option><option>Length</option><option>Width</option><option>Equivalent circular diameter</option></select></label>
+<label>Reported lower bound (µm)<input type="number" min="0" step="any" id="minA" placeholder="10"></label>
+<label>Reported upper bound (µm)<input type="number" min="0" step="any" id="maxA" placeholder="1000"></label>
+<label>Individual sizes (µm)<textarea rows="3" style="width:100%" id="sizesA"></textarea></label></fieldset>
+<fieldset style="min-width:0"><legend>Record B</legend>
+<label>Measured dimension<select id="dimB"><option value="">Select dimension</option><option>Length</option><option>Width</option><option>Equivalent circular diameter</option></select></label>
+<label>Reported lower bound (µm)<input type="number" min="0" step="any" id="minB" placeholder="100"></label>
+<label>Reported upper bound (µm)<input type="number" min="0" step="any" id="maxB" placeholder="5000"></label>
+<label>Individual sizes (µm)<textarea rows="3" style="width:100%" id="sizesB"></textarea></label></fieldset></div>
+<button type="button" id="countSizes">Count particles</button> <button type="button" id="sizeSave" disabled>Download original sizes and counts (JSON)</button> <button type="button" id="sizeClear">Reset lists</button>
+<p role="status" id="sizeOutcome">Enter the reported bounds for both records.</p></div>
+</div>
+<div class="hz-page" id="hzPageMass" role="region" aria-labelledby="hzNavMass" hidden>
+<article id="aqMassEstimator" class="hz-visual">
+<h3>Particle Number–Mass Estimation</h3><p>Estimate mass from particle-number concentration and representative particle geometry. This is a separate model from particle-size rescaling, not a measured mass concentration.</p>
+<div class="calculator-grid">
+<label>Particle count concentration (particles/L)<input id="amCount" type="number" min="0" step="any" value="100"></label>
+<label>Particle shape<select id="amShape"><option value="ellipsoid">Fragment — ellipsoid</option><option value="fiber">Fiber — cylinder</option><option value="sphere">Sphere</option></select></label>
+<label>Polymer density (g/cm³)<input id="amDensity" type="number" min="0" step="any" value="0.95"></label>
+<label id="amLengthLabel">Length (µm)<input id="amLength" type="number" min="0" step="any" value="100"></label>
+<label id="amWidthLabel">Width (µm)<input id="amWidth" type="number" min="0" step="any" value="50"></label>
+<label id="amThicknessLabel">Assumed thickness (µm)<input id="amThickness" type="number" min="0" step="any" value="20"></label></div>
+<p class="ml-muted">Illustrative defaults only. Density must be appropriate for the polymer. Thickness is not determined by a 2D image. Use representative dimensions for a homogeneous size/shape/polymer group; calculate heterogeneous groups separately and sum their mass concentrations.</p>
+<div id="amResult" class="calculator-output" aria-live="polite"></div><p>
+<button type="button" id="amReset">Reset mass example</button></p>
+<details><summary>Equations and scientific limitations</summary><p>Ellipsoid: V = πLWT/6. Cylinder: V = πD²L/4. Sphere: V = πD³/6. Dimensions are in µm; V is in µm³. Estimated mass per particle (µg) = density × V × 10⁻⁶. Estimated concentration (µg/L) = particles/L × mass per particle.</p><p>Mean dimensions do not necessarily yield mean particle mass. Prefer individual particle volumes or size-resolved groups. Weathering, porosity, irregular shapes and density uncertainty can bias results. Do not use these estimates as measured Py-GC-MS values or automatically merge them into research datasets.</p></details>
+<h3>How researchers bridge measurement differences</h3><p><strong>Empirical estimation:</strong> infer 3D geometry from imaging with explicit thickness and density assumptions.</p><p><strong>Tandem analysis:</strong> sequential Raman and Py-GC-MS on the same sample or compatible filter can provide paired number and mass measurements when recovery, filter compatibility and analytical interference are validated.</p><p><strong>Size-fractionated reporting:</strong> compare matched size brackets and polymer coverage; size matching alone does not establish number–mass equivalence.</p></article>
+</div>
+<div class="hz-page" id="hzPageGuide" role="region" aria-labelledby="hzNavGuide" hidden>
+<div class="hz-sheet">
+<h3>Choose a method</h3>
+<p><strong>Individual sizes available?</strong> Recount both records over their shared interval using the same measured dimension.</p>
+<p><strong>Only a concentration available?</strong> Use the experimental power-law calculator only for surface-water particle counts per cubic meter with defensible size bounds and a justified exponent. Keep measured values separate from modeled estimates.</p>
+<p>For a mass estimate, document the assumed shape, dimensions and density separately.</p></div>
+<details open class="particle-properties"><summary>Method and limitations</summary><p>Correction factor = integral of d^(-α) over target range divided by the integral over the original range. Multiply the reported concentration by this factor. The default exponent 1.6 is an illustrative assumption; validate it using size-resolved measurements. Sensitivity across α ± 10% is not a confidence interval. Rescaling does not correct sampling efficiency, identification bias or contamination. Extrapolation is blocked in this prototype.</p><a href="https://doi.org/10.1021/acs.est.0c02982">Koelmans et al. (2020), Solving the Nonalignment of Methods and Approaches Used in Microplastic Research to Consistently Characterize Risk</a></details>
+<details class="particle-properties"><summary>Mesh opening and analytical detection limit</summary><p>A 20 µm sieve describes collection. If polymer identification is reliable only from 50 µm, the 20–50 µm fraction cannot be assumed to have chemical confirmation. For a confirmed count, use the overlapping validated interval and recount from size-resolved data. A total alone cannot establish that count.</p>
+<button type="button" data-ww-tab="treatment">See wastewater protocol</button></details><p>
+<button type="button" data-lake-view="size">Compare Lake Alhajuela size classes</button></p>
+<details id="baySizes"><summary>Chesapeake Bay size classes and the 333 µm mesh</summary><p>The Chesapeake Bay Program classifies particles from 1 nm to less than 1 µm as nanoplastics and from 1 µm to less than 5 mm (5,000 µm) as microplastics for this regional assessment.</p><p><strong>Why 333 µm?</strong> A 333 µm mesh sets a nominal sampling cutoff. Smaller microplastics can pass through it. Keep each study’s actual mesh size and measured range, even when two studies use the same size label.</p><p>Extending a result below the mesh cutoff requires assumptions. Report any extrapolation separately from measured counts.</p><a href="https://www.chesapeakebay.net/files/documents/Final_Stand_Term_DocFINAL.pdf" target="_blank" rel="noopener noreferrer">Chesapeake Bay Program size and unit recommendations (PDF, Table 3)</a></details>
+<p class="dw-note">Literature reference: IJC page 43 cites Kooi et al. (2021), α = 2.68 for freshwater surface-water particle length. Use only when the size definition and model fit range are appropriate; the report notes lower fit limits of 56–354 µm across models. The illustrative default remains 1.6. <a href="https://ijc.org/sites/default/files/SAB_MicroplasticsRpt_SuppMaterialsA.pdf">IJC methodology</a></p>
+<div class="hz-sheet">
+<h3>Scientific context</h3>
+<p class="ml-muted">AquaPlastic uses its own implementation of published mathematical methods. Related independent research resource: <a href="https://hannahhapich.shinyapps.io/match/">MaTCH</a> · <a href="https://doi.org/10.1021/acs.est.4c02406">Hapich et al. (2024)</a>. No affiliation or validation by MaTCH is implied.</p></div>{{references:harmonizationPanelReferences}}
+</div>
+<div id="hzReturn" hidden>
+<button type="button" data-hz-go="Calculate" aria-controls="hzPageCalculate">← Back to calculator</button></div>
+</section>

@@ -1,0 +1,654 @@
+[
+  {
+    "state": "North Carolina",
+    "river": "Neuse River",
+    "site": "Neuse River Basin: 15 USGS gauging sites, including tributaries and the Neuse mainstem; the range is basin-wide, not a mainstem-only concentration.",
+    "period": "July 2020–July 2021",
+    "years": [
+      "2020",
+      "2021"
+    ],
+    "matrix": "Water",
+    "metric": "Basin-wide water microplastic abundance (335 μm trawl)",
+    "value": "0.02–221 particles/m³",
+    "unit": "particles/m³",
+    "method": "335 μm neuston-net trawl; 90 water samples across 15 sites.",
+    "methods": {
+      "samplingVolume": "9–134 m³ per trawl.",
+      "sizeRange": "Particles retained by a 335 μm mesh.",
+      "identification": "Fourier-transform infrared spectroscopy (FTIR) for polymer identification.",
+      "qualityChecks": "Two laboratory blanks showed no microplastic contamination; see study for methods and limitations."
+    },
+    "source": "Kurki-Fox et al. (2023), Neuse River Basin study.",
+    "citation": "Kurki-Fox, J. J., Doll, B. A., Monteleone, B., West, K., Putnam, G., Kelleher, L., Krause, S., & Schneidewind, U. (2023). Microplastic distribution and characteristics across a large river basin: Insights from the Neuse River in North Carolina, USA. Science of the Total Environment, 878, 162940. https://doi.org/10.1016/j.scitotenv.2023.162940",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the full study (NOAA)",
+        "https://repository.library.noaa.gov/view/noaa/62141/noaa_62141_DS1.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.1016/j.scitotenv.2023.162940"
+      ],
+      [
+        "NC Health News coverage (2023)",
+        "https://www.northcarolinahealthnews.org/2023/08/05/study-is-first-to-sample-nc-rivers-streams-for-microplastics/"
+      ]
+    ],
+    "id": 0,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Broad River",
+    "site": "Broad River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "24 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 1,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "French Broad River",
+    "site": "French Broad River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "16 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 2,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Green River",
+    "site": "Green River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "27 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 3,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Hiwassee River",
+    "site": "Hiwassee River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "30 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 4,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Little Tennessee River",
+    "site": "Little Tennessee River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "37 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 5,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "New River (mountain)",
+    "site": "New River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "29 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 6,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Watauga River",
+    "site": "Watauga River watershed in western North Carolina; multiple waterways. The source reports a watershed average, not an individual site or mainstem-only measurement.",
+    "period": "Sampling dates not stated in source summary; reported March 1, 2022",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Watershed mean microplastic count (community monitoring)",
+    "value": "17 particles/L",
+    "unit": "particles/L",
+    "method": "Surface-water sampling and analysis reported by MountainTrue; detailed protocols and sample counts are not provided in this summary.",
+    "methods": {
+      "samplingVolume": "Not stated in the source summary.",
+      "sizeRange": "Microplastics described as less than 5 mm; lower cutoff not stated.",
+      "identification": "Particle categories reported; detailed identification and polymer confirmation not stated in this source summary.",
+      "qualityChecks": "Blanks, recovery tests and quality controls not described in this source summary. Treat as preliminary community monitoring."
+    },
+    "source": "MountainTrue (2022), western North Carolina watershed monitoring.",
+    "citation": "Olaechea, K. (2022, March 1). Microplastic pollution is widespread throughout the waters of Western North Carolina. MountainTrue. https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read MountainTrue's watershed results",
+        "https://mountaintrue.org/microplastic-pollution-is-widespread-throughout-the-waters-of-western-north-carolina/"
+      ]
+    ],
+    "id": 7,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Community monitoring"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Haw River",
+    "site": "Haw River and Jordan Lake, North Carolina; combined preliminary result. The abstract does not provide separate river and lake values.",
+    "period": "Sampling dates not stated; conference poster presented March 2025",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Preliminary average across Haw River and Jordan Lake",
+    "value": "8.3 particles/L",
+    "unit": "particles/L",
+    "method": "2-L grab sampling; Nile red fluorescence method described in conference abstract.",
+    "methods": {
+      "samplingVolume": "2 L per grab sample.",
+      "sizeRange": "Method targets particles greater than 41 μm.",
+      "identification": "Nile red fluorescence; the abstract does not state polymer confirmation.",
+      "qualityChecks": "Blank results and quality controls not reported in the abstract; preliminary conference data."
+    },
+    "source": "Moran, Ghobrial and McKee (2025), ASLO conference abstract; preliminary.",
+    "citation": "Moran, R., Ghobrial, S., & McKee, B. (2025). Technique development: Investigating drivers of spatiotemporal variation of microplastics in freshwater systems [Conference poster abstract]. ASLO Aquatic Sciences Meeting. https://aslo.secure-platform.com/2025/solicitations/16/sessiongallery/2032/application/9181",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read conference abstract",
+        "https://aslo.secure-platform.com/2025/solicitations/16/sessiongallery/2032/application/9181"
+      ]
+    ],
+    "id": 8,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Conference abstract (preliminary)"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Catawba River",
+    "site": "Five locations in the Catawba River Basin, including Catawba River and Lake Norman. Result combines sites and is not a river-only concentration.",
+    "period": "June–November 2021",
+    "years": [
+      "2021"
+    ],
+    "matrix": "Water",
+    "metric": "Water samples with reported microplastic detection",
+    "value": "80 of 80 samples",
+    "unit": "samples",
+    "method": "Water samples vacuum-filtered and examined with a compound microscope; high-school research study.",
+    "methods": {
+      "samplingVolume": "Approximately 0.5 L per sample, collected in half-filled 1 L glass jars.",
+      "sizeRange": "11 μm filter paper; particles were counted within eight marked areas of each filter.",
+      "identification": "Microscopy with visual characteristics and hot-needle test; polymer confirmation is not described.",
+      "qualityChecks": "Collectors wore non-synthetic clothing and sealed jars underwater; blank and recovery results require further verification. Detection frequency is not concentration."
+    },
+    "source": "Farella and Farquhar (2022), International Journal of High School Research.",
+    "citation": "Farella, V. A., & Farquhar, S. (2022). Microplastics—A not so micro problem: Prevelence in a North Carolina freshwater system. International Journal of High School Research, 4(5), 28–37. https://doi.org/10.36838/v4i5.5",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the study",
+        "https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume4-issue5/2022_45_p28_Farella.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.36838/v4i5.5"
+      ]
+    ],
+    "id": 9,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Journal article (high-school research)"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Trent River",
+    "site": "Trent River, North Carolina; one sample taken during a dry period with very low, stagnant flow. Exact date and coordinates are not stated in the article text.",
+    "period": "July 2020–July 2021 study period; exact sample date not stated in article text",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Single water sample (335 μm trawl)",
+    "value": "11 particles/m³",
+    "unit": "particles/m³",
+    "method": "Single sample from the study's 335 μm trawl series; this is not a Trent River average.",
+    "methods": {
+      "samplingVolume": "Individual Trent sample volume not stated in the article text; trawl samples ranged from 9–134 m³.",
+      "sizeRange": "Particles retained by a 335 μm mesh.",
+      "identification": "Fourier-transform infrared spectroscopy (FTIR) for polymer identification.",
+      "qualityChecks": "Two laboratory blanks showed no microplastic contamination; see study for methods and limitations."
+    },
+    "source": "Kurki-Fox et al. (2023), Neuse River Basin study.",
+    "citation": "Kurki-Fox, J. J., Doll, B. A., Monteleone, B., West, K., Putnam, G., Kelleher, L., Krause, S., & Schneidewind, U. (2023). Microplastic distribution and characteristics across a large river basin: Insights from the Neuse River in North Carolina, USA. Science of the Total Environment, 878, 162940. https://doi.org/10.1016/j.scitotenv.2023.162940",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the full study (NOAA)",
+        "https://repository.library.noaa.gov/view/noaa/62141/noaa_62141_DS1.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.1016/j.scitotenv.2023.162940"
+      ],
+      [
+        "NC Health News coverage (2023)",
+        "https://www.northcarolinahealthnews.org/2023/08/05/study-is-first-to-sample-nc-rivers-streams-for-microplastics/"
+      ]
+    ],
+    "id": 10,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Neuse River",
+    "site": "Three Neuse River mainstem locations; one bailing sample per site. Range is from these three samples, not a river-wide average.",
+    "period": "Winter or spring 2021",
+    "years": [
+      "2021"
+    ],
+    "matrix": "Water",
+    "metric": "Mainstem water samples (64 μm sieve)",
+    "value": "100–120 particles/m³",
+    "unit": "particles/m³",
+    "method": "100 L surface-water bailing samples filtered through a 64 μm sieve; one sample at each site.",
+    "methods": {
+      "samplingVolume": "100 L at each of three mainstem sites.",
+      "sizeRange": "Particles retained by a 64 μm sieve; study compared this method with 335 μm trawls.",
+      "identification": "Raman spectroscopy was used to identify polymers in bailing samples.",
+      "qualityChecks": "Two laboratory blanks had no microplastic contamination. Five field air blanks were assessed; two urban-site blanks showed possible contamination. See full paper."
+    },
+    "source": "Kurki-Fox et al. (2023), Neuse River Basin study.",
+    "citation": "Kurki-Fox, J. J., Doll, B. A., Monteleone, B., West, K., Putnam, G., Kelleher, L., Krause, S., & Schneidewind, U. (2023). Microplastic distribution and characteristics across a large river basin: Insights from the Neuse River in North Carolina, USA. Science of the Total Environment, 878, 162940. https://doi.org/10.1016/j.scitotenv.2023.162940",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the full study (NOAA)",
+        "https://repository.library.noaa.gov/view/noaa/62141/noaa_62141_DS1.pdf"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.1016/j.scitotenv.2023.162940"
+      ],
+      [
+        "NC Health News coverage (2023)",
+        "https://www.northcarolinahealthnews.org/2023/08/05/study-is-first-to-sample-nc-rivers-streams-for-microplastics/"
+      ]
+    ],
+    "id": 11,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Yadkin River",
+    "site": "Three river-water areas: near Crater Park in Elkin, near the I-40 overpass in Clemmons, and Yadkin River Park in Linwood, North Carolina.",
+    "period": "Sampling dates not stated in article; study published 2024",
+    "years": [],
+    "matrix": "Water",
+    "metric": "River-water study locations (no concentration reported here)",
+    "value": "3 sampling areas",
+    "unit": "sampling areas",
+    "method": "Triplicate 50 mL surface-water samples, extraction and micro-Raman analysis with computational polymer identification. This number counts sampling areas; it is not microplastic abundance.",
+    "methods": {
+      "samplingVolume": "Three 50 mL surface-water samples per river-water area.",
+      "sizeRange": "Analyzed particle dimensions generally below 20 μm; see study for method limitations.",
+      "identification": "Micro-Raman spectra assessed with neural-network and spectral-reference methods.",
+      "qualityChecks": "The paper discusses control samples and potential cross-contamination during slide preparation; model agreement was limited. See study for limitations."
+    },
+    "source": "Williams, Arunprasad and Aravamudhan (2024), Environmental Systems Research.",
+    "citation": "Williams, W. A., Arunprasad, A., & Aravamudhan, S. (2024). Application of a modified set of GoogLeNet and ResNet-18 convolutional neural networks towards the identification of environmentally derived-MPLs in the Yadkin-pee dee river basin. Environmental Systems Research, 13, 53. https://doi.org/10.1186/s40068-024-00384-1",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the study",
+        "https://link.springer.com/article/10.1186/s40068-024-00384-1"
+      ]
+    ],
+    "id": 12,
+    "resultType": "study",
+    "resultLabel": "Study detail — not a concentration",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Pigeon River",
+    "site": "Richland Creek watershed near Waynesville, North Carolina, in the Pigeon River Basin. This is a tributary watershed result, not a Pigeon River mainstem concentration.",
+    "period": "August 2022–November 2023",
+    "years": [
+      "2022",
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Richland Creek watershed mean (baseflow and stormflow)",
+    "value": "11.8 particles/L",
+    "unit": "particles/L",
+    "method": "341 grab and automated water samples across Richland Creek study sites during baseflow and stormflow; mean across analyzed samples.",
+    "methods": {
+      "samplingVolume": "Sampling volumes varied by method and sampling period; consult the article.",
+      "sizeRange": "Consult the study for particle-size range and detection limits; observations below 1.5 particles/L were treated as below detection.",
+      "identification": "Microscopic particle counts; a subset of suspected particles was examined using Raman spectroscopy.",
+      "qualityChecks": "Field and laboratory water blanks ranged from 0 to 4 items/L, averaging 1.5 items/L; below-detection samples were assigned half the detection level for statistical analysis. See paper for full procedures."
+    },
+    "source": "Miller et al. (2024), Richland Creek headwater-basin study.",
+    "citation": "Miller, J., Barrett, N., Love, J., Gray, A., Youker, R., Hall, C., Meiri, N., Gaesser, M., Randall, G., Jarrett, R., & Spafford, J. (2024). Temporal and spatial variations in microplastic concentrations in small headwater basins in the southern Blue Ridge Mountains, North Carolina, USA. Environments, 11(11), 240. https://doi.org/10.3390/environments11110240",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read study",
+        "https://www.mdpi.com/2076-3298/11/11/240"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.3390/environments11110240"
+      ],
+      [
+        "Pigeon River Basin context",
+        "https://files.nc.gov/ncdeq/Water%20Quality/Planning/BPU/BPU/French_Broad/French%20Broad%20Plans/2011%20Plan/Chap2_Pigeon.pdf"
+      ]
+    ],
+    "id": 13,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Cullasaja River",
+    "site": "Coker Branch (listed as Coker Creek in the study table), Highlands Biological Station, North Carolina. This is a tributary of the Cullasaja River, not a mainstem measurement.",
+    "period": "August 8, 2022–January 16, 2024",
+    "years": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matrix": "Water",
+    "metric": "Tributary mean microplastic concentration (baseflow and stormflow)",
+    "value": "15.1 particles/L",
+    "unit": "particles/L",
+    "method": "90 water samples from the named tributary; study used grab and automated sampling during baseflow and stormflow.",
+    "methods": {
+      "samplingVolume": "Sampling volumes varied by collection method; consult the study.",
+      "sizeRange": "See study for size range and detection method; the Cullasaja basin reporting limit was <2.9 particles/L.",
+      "identification": "Microscopic counting and a subset checked with Raman spectroscopy; consult the paper for identification methods.",
+      "qualityChecks": "The study reports laboratory blanks at Highlands Biological Station averaging 2.96 particles per 350 mL bottle (57 blanks); below-detection observations were assigned half the detection level for statistical analysis."
+    },
+    "source": "Miller et al. (2024), Cullasaja River Basin tributary study.",
+    "citation": "Miller, J., Barrett, N., Love, J., Gray, A., Youker, R., Hall, C., Meiri, N., Gaesser, M., Randall, G., Jarrett, R., & Spafford, J. (2024). Temporal and spatial variations in microplastic concentrations in small headwater basins in the southern Blue Ridge Mountains, North Carolina, USA. Environments, 11(11), 240. https://doi.org/10.3390/environments11110240",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the study",
+        "https://www.mdpi.com/2076-3298/11/11/240"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.3390/environments11110240"
+      ]
+    ],
+    "id": 14,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Cullasaja River",
+    "site": "Station Branch, Highlands Biological Station, North Carolina. This is a tributary of the Cullasaja River, not a mainstem measurement.",
+    "period": "August 8, 2022–January 16, 2024",
+    "years": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matrix": "Water",
+    "metric": "Tributary mean microplastic concentration (baseflow and stormflow)",
+    "value": "16.4 particles/L",
+    "unit": "particles/L",
+    "method": "66 water samples from the named tributary; study used grab and automated sampling during baseflow and stormflow.",
+    "methods": {
+      "samplingVolume": "Sampling volumes varied by collection method; consult the study.",
+      "sizeRange": "See study for size range and detection method; the Cullasaja basin reporting limit was <2.9 particles/L.",
+      "identification": "Microscopic counting and a subset checked with Raman spectroscopy; consult the paper for identification methods.",
+      "qualityChecks": "The study reports laboratory blanks at Highlands Biological Station averaging 2.96 particles per 350 mL bottle (57 blanks); below-detection observations were assigned half the detection level for statistical analysis."
+    },
+    "source": "Miller et al. (2024), Cullasaja River Basin tributary study.",
+    "citation": "Miller, J., Barrett, N., Love, J., Gray, A., Youker, R., Hall, C., Meiri, N., Gaesser, M., Randall, G., Jarrett, R., & Spafford, J. (2024). Temporal and spatial variations in microplastic concentrations in small headwater basins in the southern Blue Ridge Mountains, North Carolina, USA. Environments, 11(11), 240. https://doi.org/10.3390/environments11110240",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the study",
+        "https://www.mdpi.com/2076-3298/11/11/240"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.3390/environments11110240"
+      ]
+    ],
+    "id": 15,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Allen Creek",
+    "site": "Site 8, upper Allen Creek conservation area near Waynesville, North Carolina. Allen Creek is a tributary of Richland Creek within the Pigeon River Basin.",
+    "period": "August 2022–November 2023",
+    "years": [
+      "2022",
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean for suspected microplastics (baseflow and stormflow)",
+    "value": "16.4 particles/L",
+    "unit": "particles/L",
+    "method": "105 baseflow and stormflow water samples; grab and automated collection. Site-specific result, not a Pigeon River mainstem concentration.",
+    "methods": {
+      "samplingVolume": "Automated samples were about 330 mL initially, increased to about 1,000 mL in 2023; grab sample volumes also varied.",
+      "sizeRange": "Particles greater than 100 μm were counted in Richland Creek basin samples; the water concentration reporting limit was 1.5 particles/L.",
+      "identification": "Visual identification with stereomicroscopy; a subset of suspected particles was examined using Raman spectroscopy.",
+      "qualityChecks": "Richland Creek water field and laboratory blanks ranged 0–4 items/L, with an average of 1.5 items/L; concentrations below detection were assigned half the detection level for statistical analysis."
+    },
+    "source": "Miller et al. (2024), site 8 in the Richland Creek study.",
+    "citation": "Miller, J., Barrett, N., Love, J., Gray, A., Youker, R., Hall, C., Meiri, N., Gaesser, M., Randall, G., Jarrett, R., & Spafford, J. (2024). Temporal and spatial variations in microplastic concentrations in small headwater basins in the southern Blue Ridge Mountains, North Carolina, USA. Environments, 11(11), 240. https://doi.org/10.3390/environments11110240",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read study",
+        "https://www.mdpi.com/2076-3298/11/11/240"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.3390/environments11110240"
+      ]
+    ],
+    "id": 16,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "state": "North Carolina",
+    "river": "Richland Creek",
+    "site": "Site 3, main channel of Richland Creek within Waynesville, North Carolina, in the Pigeon River Basin.",
+    "period": "August 2022–November 2023",
+    "years": [
+      "2022",
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Site mean for suspected microplastics (baseflow and stormflow)",
+    "value": "11.0 particles/L",
+    "unit": "particles/L",
+    "method": "113 baseflow and stormflow water samples at site 3; grab and automated collection. This is a site-specific result, not a Pigeon River mainstem concentration.",
+    "methods": {
+      "samplingVolume": "Automated samples were about 330 mL initially, increased to about 1,000 mL in 2023; grab sample volumes also varied.",
+      "sizeRange": "Particles greater than 100 μm were counted in Richland Creek basin samples; concentration reporting limit was 1.5 particles/L.",
+      "identification": "Visual identification with stereomicroscopy; a subset of suspected particles was examined using Raman spectroscopy.",
+      "qualityChecks": "Richland Creek field and laboratory water blanks ranged from 0 to 4 items/L, averaging 1.5 items/L; observations below detection were assigned half the detection level for statistical analysis."
+    },
+    "source": "Miller et al. (2024), Richland Creek site 3.",
+    "citation": "Miller, J., Barrett, N., Love, J., Gray, A., Youker, R., Hall, C., Meiri, N., Gaesser, M., Randall, G., Jarrett, R., & Spafford, J. (2024). Temporal and spatial variations in microplastic concentrations in small headwater basins in the southern Blue Ridge Mountains, North Carolina, USA. Environments, 11(11), 240. https://doi.org/10.3390/environments11110240",
+    "latitude": null,
+    "longitude": null,
+    "links": [
+      [
+        "Read the study",
+        "https://www.mdpi.com/2076-3298/11/11/240"
+      ],
+      [
+        "Study DOI",
+        "https://doi.org/10.3390/environments11110240"
+      ]
+    ],
+    "id": 17,
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  }
+]

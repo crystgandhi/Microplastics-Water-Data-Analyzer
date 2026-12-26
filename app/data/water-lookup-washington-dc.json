@@ -1,0 +1,142 @@
+[
+  {
+    "river": "Anacostia River watershed",
+    "site": "Multiple watershed sample sites; see thesis for site-level details",
+    "period": "Sample dates vary by site; thesis published 2024",
+    "years": [],
+    "matrix": "Sediment",
+    "metric": "Sediment microplastics",
+    "value": "41.1–433.9 particles/kg",
+    "unit": "particles/kg",
+    "method": "Sediment samples were analyzed for microplastics and glass microbeads; consult the thesis for site-level details.",
+    "methods": {
+      "samplingVolume": "Not applicable to sediment; sample mass details are not in the app's source summary.",
+      "sizeRange": "Not stated in the app's source summary; see thesis.",
+      "identification": "Not stated in the app's source summary; see thesis.",
+      "qualityChecks": "Not stated in the app's source summary; see thesis."
+    },
+    "source": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "citation": "Craig, J. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers [Master's thesis, American University].",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open American University thesis record",
+        "https://aura.american.edu/articles/thesis/MICROPLASTIC_AND_MICROBEAD_ABUNDANCE_IN_FRESHWATER_SYSTEMS_A_CASE_STUDY_OF_THE_ANACOSTIA_AND_PATUXENT_RIVERS/25843828"
+      ]
+    ],
+    "id": 0,
+    "state": "Maryland / Washington, D.C.",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  },
+  {
+    "river": "Anacostia River watershed",
+    "site": "Multiple watershed sample sites; see thesis for site-level details",
+    "period": "Sample dates vary by site; thesis published 2024",
+    "years": [],
+    "matrix": "Sediment",
+    "metric": "Glass microbeads",
+    "value": "51.9–5,008.1 beads/kg",
+    "unit": "beads/kg",
+    "method": "Sediment samples were analyzed for microplastics and glass microbeads; consult the thesis for site-level details.",
+    "methods": {
+      "samplingVolume": "Not applicable to sediment; sample mass details are not in the app's source summary.",
+      "sizeRange": "Not stated in the app's source summary; see thesis.",
+      "identification": "Not stated in the app's source summary; see thesis.",
+      "qualityChecks": "Not stated in the app's source summary; see thesis."
+    },
+    "source": "Craig, J.A. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers. M.S. thesis, American University.",
+    "citation": "Craig, J. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers [Master's thesis, American University].",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open American University thesis record",
+        "https://aura.american.edu/articles/thesis/MICROPLASTIC_AND_MICROBEAD_ABUNDANCE_IN_FRESHWATER_SYSTEMS_A_CASE_STUDY_OF_THE_ANACOSTIA_AND_PATUXENT_RIVERS/25843828"
+      ]
+    ],
+    "id": 1,
+    "state": "Maryland / Washington, D.C.",
+    "resultType": "other",
+    "resultLabel": "Other particle measurement (glass microbeads)",
+    "evidence": "Thesis"
+  },
+  {
+    "river": "Nash Run",
+    "site": "Multiple field sampling locations along Nash Run; site details in article",
+    "period": "Sampling date not shown in current summary; study published in 2023",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Water microplastics",
+    "value": "24–127 particles/L",
+    "unit": "particles/L",
+    "method": "Field sampling of an urban tributary; water and sediment were analyzed separately.",
+    "methods": {
+      "samplingVolume": "Not stated in the app's source summary; see article.",
+      "sizeRange": "Not stated in the app's source summary; see article.",
+      "identification": "Not stated in the app's source summary; see article.",
+      "qualityChecks": "Not stated in the app's source summary; see article."
+    },
+    "source": "Davey et al. (2023). Microplastics and Polycyclic Aromatic Hydrocarbons in Nash Run. Water, Air, & Soil Pollution 234, 493. DOI: 10.1007/s11270-023-06468-5.",
+    "citation": "Davey, E., Meiller, J., MacAvoy, S., Fox, D., Fontana, K., Landaverde, N., & Balestra, B. (2023). Microplastics and Polycyclic Aromatic Hydrocarbons: Abundance, Distribution, and Chemical Analyses in the Nash Run, an Urban Tributary to the Anacostia River (Washington, DC, USA). Water, Air, & Soil Pollution, 234, 493. https://doi.org/10.1007/s11270-023-06468-5",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open article DOI",
+        "https://doi.org/10.1007/s11270-023-06468-5"
+      ],
+      [
+        "Open American University study summary",
+        "https://www.american.edu/media/news/20230920_microplastics-pollution.cfm"
+      ]
+    ],
+    "id": 2,
+    "state": "Washington, D.C.",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Journal article"
+  },
+  {
+    "river": "Nash Run",
+    "site": "Multiple field sampling locations along Nash Run; site details in article",
+    "period": "Sampling date not shown in current summary; study published in 2023",
+    "years": [],
+    "matrix": "Sediment",
+    "metric": "Sediment microplastics",
+    "value": "0.35–4.1 particles/g",
+    "unit": "particles/g",
+    "method": "Field sampling of an urban tributary; water and sediment were analyzed separately.",
+    "methods": {
+      "samplingVolume": "Not stated in the app's source summary; see article.",
+      "sizeRange": "Not stated in the app's source summary; see article.",
+      "identification": "Not stated in the app's source summary; see article.",
+      "qualityChecks": "Not stated in the app's source summary; see article."
+    },
+    "source": "Davey et al. (2023). Microplastics and Polycyclic Aromatic Hydrocarbons in Nash Run. Water, Air, & Soil Pollution 234, 493. DOI: 10.1007/s11270-023-06468-5.",
+    "citation": "Craig, J. (2024). Microplastic and Microbead Abundance in Freshwater Systems: A Case Study of the Anacostia and Patuxent Rivers [Master's thesis, American University].",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "links": [
+      [
+        "Open article DOI",
+        "https://doi.org/10.1007/s11270-023-06468-5"
+      ],
+      [
+        "Open American University study summary",
+        "https://www.american.edu/media/news/20230920_microplastics-pollution.cfm"
+      ]
+    ],
+    "id": 3,
+    "state": "Washington, D.C.",
+    "resultType": "concentration",
+    "resultLabel": "Concentration / surface abundance",
+    "evidence": "Thesis"
+  }
+]

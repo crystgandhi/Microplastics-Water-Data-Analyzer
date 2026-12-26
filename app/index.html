@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AquaPlastic | Microplastics Water Data Analyzer</title>
+<link rel="stylesheet" href="css/style.css">
+
+
+
+
+
+
+
+<link rel="icon" href="data:,">
+
+</head>
+<body>
+<header><div><h1>AquaPlastic</h1><p>Microplastics Water Data Analyzer</p><p>Research · Data Analytics · Environmental Sustainability</p><div class="publication-link"><a href="https://doi.org/10.5281/zenodo.24836336" target="_blank" rel="noopener"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24836336.svg" alt="DOI: 10.5281/zenodo.24836336"></a><a href="https://doi.org/10.5281/zenodo.24836336" target="_blank" rel="noopener">Zenodo software release · v1.0.0</a></div></div><label for="state">Choose a state or district <select id="state"><option value="maryland">Maryland</option><option value="virginia" selected>Virginia</option><option value="north-carolina">North Carolina</option><option value="washington-dc">Washington, D.C.</option> <option value="texas">Texas</option></select></label></header>
+
+<nav class="app-nav" aria-label="App sections"><div class="nav-brand">AquaPlastic<small>Water research platform</small></div><div class="nav-group" role="group" aria-label="Overview"><div class="nav-group-title" aria-hidden="true">Overview</div><button id="dashboardTab" type="button" aria-pressed="false">Dashboard</button><button id="downloadsTab" type="button" aria-pressed="false">Download Research Data</button></div><div class="nav-group" role="group" aria-label="Data exploration"><div class="nav-group-title" aria-hidden="true">Data exploration</div><button id="browseTab" type="button" aria-pressed="true">Browse Records</button><button id="categoriesTab" type="button" aria-pressed="false">Measurement Comparability Checker</button><button id="drinkingTab" type="button" aria-pressed="false">Drinking Water Analysis</button><button id="sedimentTab" type="button" aria-pressed="false">Great Lakes Sediment</button></div><div class="nav-group" role="group" aria-label="Scientific analysis"><div class="nav-group-title" aria-hidden="true">Scientific analysis</div><button id="polymerTab" type="button" aria-pressed="false">Polymer Distribution Analysis</button><button id="qualityTab" type="button" aria-pressed="false">Dataset Quality Assessment</button><button id="harmonizationTab" type="button" aria-pressed="false">Particle Size Harmonization</button><button id="comparisonTab" type="button" aria-pressed="false">U.S. Comparison Context</button></div><div class="nav-group" role="group" aria-label="Treatment &amp; sustainability"><div class="nav-group-title" aria-hidden="true">Treatment &amp; sustainability</div><button id="treatmentTab" type="button" aria-pressed="false">Treatment Methodologies</button><button id="stormwaterTab" type="button" aria-pressed="false">Stormwater &amp; Rainwater</button><button id="calculatorTab" type="button" aria-pressed="false">Plastic-use Calculator</button></div><div class="nav-group" role="group" aria-label="Health &amp; policy"><div class="nav-group-title" aria-hidden="true">Health &amp; policy</div><button id="healthTab" type="button" aria-pressed="false">Health Context</button><button id="sourcesTab" type="button" aria-pressed="false">Methods &amp; Policy Sources</button></div></nav><main id="main-content" tabindex="-1">{{view:dashboard}}{{view:treatment}}{{view:calculator}}{{view:comparison}}{{view:polymer}}{{view:drinking}}{{view:sources}}{{view:health}}{{view:harmonization}}{{view:comparability}}{{view:sediment}}{{view:quality-assessment}}{{view:stormwater}}{{view:downloads}}</main>
+<script src="js/state-lookup.js"></script>
+<script src="js/main.js"></script>
+<script src="js/calculator.js"></script>
+<script src="js/resources.js"></script>
+<script src="js/drinking.js"></script>
+<script src="js/tool-navigation.js"></script>
+<script src="js/harmonization.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/comparability.js"></script>
+<script src="js/sediment.js"></script>
+<script src="js/quality-assessment.js"></script>
+<script src="js/stormwater.js"></script>
+<script src="js/startup.js"></script>
+<script src="js/removal.js"></script>
+<script src="js/coverage.js"></script><script src="js/drinking-export.js"></script><script src="js/navigation.js"></script>
+{{data:datasets}}<script src="js/research-export.js"></script><script src="js/reports.js"></script><script src="js/terminology.js"></script><script src="js/laundry.js"></script><script src="js/pathways.js"></script><script src="js/particle-mass.js"></script>
+<script src="js/catalog-picker.js"></script><script src="js/accessibility.js"></script><script src="js/truckee-recount.js"></script><script src="js/visualization.js"></script><script src="js/wastewater-navigation.js"></script>
+<dialog id="coastView" aria-labelledby="coastTitle"><form method="dialog" style="float:right"><button>Close</button></form>
+<h2 id="coastTitle">Southeast coastal microplastics</h2>
+<p><a href="https://doi.org/10.25923/vg9v-9b37" target="_blank" rel="noopener">Gonsalves et al. (2026), NOAA · Table 1, pp. 8–10</a> · April 8–9, 2024 conference</p>
+<p>Each row summarizes a published result. Study years refer to publications. Sampling dates and quality controls require review of the original studies.</p>
+<div class="filters"><label>State <select id="coastState"><option value="">All states</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="SC">South Carolina</option></select></label>
+<label>Result <select id="coastType"><option value="">All results</option><option>Water</option><option>Sediment</option><option>Composition</option></select></label>
+<span role="status" id="coastCount"></span><button type="button" id="coastSave">Download filtered CSV</button></div>
+<div style="overflow:auto;max-height:45dvh" tabindex="0" role="region" aria-label="Coastal study summaries"><table><thead><tr></tr></thead><tbody></tbody></table></div>
+<p><strong>Comparison limits</strong> · Keep microlayer, river and floodwater samples separate. Sediment results use area, dry mass or wet mass. A percentage describes particle composition. The report does not specify what each ± term represents in Table 1.</p>
+<p>Size intervals follow NOAA’s table, including the shared 500 µm boundary for tidal floodwater. These summaries may overlap existing Neuse River records. Check the original studies before pooling data or recalculating counts.</p></dialog>
+<script src="js/shoreline.js"></script>
+<script src="js/comparability-navigation.js"></script><script src="js/quality-navigation.js"></script><script src="js/quality-review.js"></script></body></html>

@@ -3,11 +3,43 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f8fa;color:#13344a;font:16px/1.5 system-ui}main{max-width:1140px;padding:16px;margin:auto}header,section,article{padding:clamp(15px,3vw,26px);border-radius:14px;background:white;border:1px solid #d6e4eb;margin-bottom:14px}header{background:#083b52;color:white}header a{color:#a4f3e5}small{font-weight:700;letter-spacing:.1em}h1,h2,h3,p{margin:0 0 9px}h1{font-size:clamp(24px,4vw,35px)}h2{font-size:21px}a{color:#05687b}button,select{padding:10px;font:inherit;border-radius:7px;max-width:100%;border:1px solid #8aaeba;background:white;color:#103e53}button{cursor:pointer;background:#006962;color:white;font-weight:bold}label{display:grid;gap:3px;font-weight:600}.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:12px}.bar{display:grid;grid-template-columns:52px 1fr 54px;align-items:center;gap:8px;margin:4px 0}.bar i{background:#09847c;border-radius:0 5px 5px 0;height:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}.value{font-size:21px;font-weight:700;color:#006962}article{margin:0;background:#f8fbfc;overflow-wrap:anywhere}summary{cursor:pointer;color:#075f74;font-weight:600}details{margin:10px 0}.note{border-left:4px solid #c38516;background:#fff7e6;padding:10px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:7px;border-bottom:1px solid #d5e1e7}th:first-child,td:first-child{text-align:left}tbody tr:nth-child(even){background:#f0f7fa}
 </style>
-<main><header><small>AQUAPLASTIC &nbsp; / &nbsp; NEW YORK</small><h1>New York water studies</h1><p>Explore reservoir source water, floating plastics in the harbor and fibers in the Hudson watershed.</p><a href="#hudson">Monthly averages</a> &nbsp; · &nbsp; <a href="#pairs">Upstream and downstream</a></header><p style="padding:10px 14px;background:#e4f5f3;color:#153c49;border-radius:8px"><a style="color:#005a68;font-weight:bold" target="_blank" rel="noopener" href="water-lookup-pennsylvania.html?region=NY">Chesapeake survey · New York detections and watershed comparison ↗</a></p>
+<main><header><small>AQUAPLASTIC &nbsp; / &nbsp; NEW YORK</small><h1>New York water studies</h1><p>Explore reservoir source water, floating plastics in the harbor and fibers in the Hudson watershed.</p><a href="#headwaters">Hudson headwaters</a> · <a href="#capture">River monitoring</a> · <a href="#hudson">Seasonal Analysis</a> &nbsp; · &nbsp; <a href="#pairs">Upstream and downstream</a></header><p style="padding:10px 14px;background:#e4f5f3;color:#153c49;border-radius:8px"><a style="color:#005a68;font-weight:bold" target="_blank" rel="noopener" href="water-lookup-pennsylvania.html?region=NY">Chesapeake survey · New York detections and watershed comparison ↗</a></p>
 <section><h2>Study records</h2><div class="controls"><label>Water body<select id="waterBody"></select></label><label>Reported unit<select id="unit"></select></label><button id="clear">Reset</button><button id="csv">Download CSV</button></div>
 <p id="status" role="status"></p><p class="note">Reservoir samples precede treatment. Keep surface densities separate from counts per liter. Observed fibers may include nonplastic materials.</p>
 <div class="grid" id="cards"></div><details id="more"><summary id="label"></summary><div class="grid" id="rest"></div></details></section>
-<section id="hudson"><small>NYSDEC &nbsp; / &nbsp; WATERSHED SUMMARY</small><h2>Monthly averages · fibers/L</h2><p>Complete samples pooled across sites and years (2022–2026). Only March through November are reported. These averages can include the tributary samples below.</p><div id="chart"></div></section>
+<section id="headwaters" aria-labelledby="headTitle">
+<small>HUDSON RIVER HEADWATERS / ADIRONDACKS</small>
+<h2 id="headTitle">Suspected microplastics in Lake Tear of the Clouds and Moss Pond</h2>
+<p>Compare the two headwater sites in July 2025 or examine the two expeditions to Lake Tear. Each bar shows a sample mean.</p>
+<div class="controls">
+<label>Compare<select id="headView"><option value="sites">Sites in 2025</option><option value="years">Lake Tear in 2023 and 2025</option></select></label>
+<label>Concentration<select id="headUnit"><option value="1">particles/mL (reported)</option><option value="1000">particles/L (converted)</option></select></label>
+</div>
+<div id="headBars" aria-live="polite" style="font-variant-numeric:tabular-nums"></div>
+<p id="headNote" style="margin-top:12px"></p>
+<p class="note">Nile Red screening cannot identify the plastic polymer. The results could reflect several sources, including hiking gear and airborne deposition. Two expeditions cannot establish a long-term trend.</p>
+<details><summary>Sampling, controls and interpretation</summary>
+<p>In 2025, the team collected three 50 mL vials per site. The laboratory filtered the samples, stained particles and used images to count and size them. The field blank measured 0.10 particles/mL. It is a control and is excluded from the site chart. AquaPlastic uses the reported means without further subtraction.</p>
+<p>The analytical size limits are unclear. Converting to liters multiplies the means by 1,000 and does not make them comparable with the fiber counts below.</p></details>
+<a href="https://adkh2h.org/wp-content/uploads/Return-to-Lake-Tear-Expedition-Report-September-2025.pdf#page=5">Expedition report, Figure 3</a> · <a href="https://adkh2h.org/microplastics-in-the-hudson-rivers-source-linked-to-hiker-foot-traffic/">Expedition overview</a>
+</section>
+<section id="capture"><small>HUDSON RIVER / PRELIMINARY FINDINGS</small>
+<h2>River monitoring with CURB</h2>
+<p class="value" id="curbRange"></p>
+<p>The Center for the Urban River at Beczak (CURB) deployed PolyGone’s Plastic Hunter. Silicone bristles mimic roots and trap particles. The range describes river water. CURB did not report a capture percentage, analytical size limits or polymer confirmation.</p>
+<a href="https://www.centerfortheurbanriver.org/news-events/news/micro-plastics.html">CURB monitoring and capture project</a></section>
+<section id="hudson" tabindex="-1" aria-labelledby="seasonTitle">
+<small>INTERACTIVE DATA VISUALIZATION / SEASONAL ANALYSIS</small>
+<h2 id="seasonTitle">Seasonal Variation in Microfiber Concentrations (2022–2026)</h2>
+<p><strong>Hudson River watershed · NYSDEC</strong> · Monthly mean observed fibers per liter (fibers/L)</p>
+<p>Each bar combines samples from multiple sites and years. December through February have no reported means. Some tributary samples below may also contribute to these averages.</p>
+<div class="controls"><label>Show months<select id="season"><option value="0">All reported months</option><option value="1">Spring (Mar–May)</option><option value="2">Summer (Jun–Aug)</option><option value="3">Autumn (Sep–Nov)</option></select></label>
+<label>Display<select id="displayMode"><option value="bars">Bar chart</option><option value="table">Data table</option></select></label></div>
+<div id="chart" style="font-variant-numeric:tabular-nums"></div>
+<p id="range" role="status" style="margin:14px 0;font-weight:600"></p>
+<p class="note">Monthly sample counts and standard deviations are unavailable in this summary. Differences in sampling sites and years may affect the pattern. Microscopy alone cannot confirm which fibers are plastic.</p>
+<a href="https://docs.google.com/spreadsheets/d/1oG6IiGJgLRVZ1GZque31MB9gVxBIRlkiKaEIdphxCGQ/edit#gid=1149568705" target="_blank" rel="noopener">View NYSDEC monthly data ↗</a>
+</section>
 <section id="pairs"><h2>Upstream and downstream · fibers/L</h2><label>Waterway and wastewater outfall<select id="stream"><option value="Rondout Creek">Rondout Creek · Kingston</option><option value="Wallkill River">Wallkill River · New Paltz</option></select></label>
 <p>Only matching dates in 2022–2026 are paired. Multiple readings at one site on a date are averaged first. Differences cannot establish treatment efficiency or causation.</p>
 <p id="count" role="status"></p><div class="scroll"><table><thead><tr><th>Date</th><th>Upstream</th><th>Downstream</th><th>Down − up</th></tr></thead><tbody id="rows"></tbody></table></div>
@@ -40,9 +72,59 @@ $('csv').onclick=()=>{
  const rows=[['ID','Water body','Site','Period','Metric','Result','Unit','Sampling','Volume','Size','Identification','Quality notes','Citation','Links'],...shown.map(r=>[r.recordKey,r.river,r.site,r.period,r.metric,r.value,r.unit,r.method,r.methods.samplingVolume,r.methods.sizeRange,r.methods.identification,r.methods.qualityChecks,r.source,r.links.map(l=>l[1]).join(' | ')])];
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(row=>row.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download='aquaplastic-new-york.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
 };
-for(let r of data.filter(r=>r.river==='Hudson River watershed')){
- const b=node('div','',$('chart'));b.className='bar';node('span',r.period.slice(0,3),b);node('i','',b).style.width=parseFloat(r.value)*10+'%';node('b',parseFloat(r.value).toFixed(2),b)
+const monthly=data.filter(r=>r.river==='Hudson River watershed' && r.metric==='Monthly watershed mean')
+ .map(r=>({month:r.period.split(' ')[0],number:Number(r.recordKey.split('-').pop()),mean:parseFloat(r.value)}))
+ .sort((a,b)=>a.number-b.number);
+const scale=Math.max(10,...monthly.map(r=>Math.ceil(r.mean)));
+function drawSeason(){
+ const season=Number($('season').value),chart=$('chart');
+ const selected=monthly.filter(r=>!season||Math.floor(r.number/3)===season);
+ chart.replaceChildren();
+ if($('displayMode').value==='table'){
+  const table=node('table','',chart),head=node('tr','',node('thead','',table));
+  for(const title of ['Month','Mean (fibers/L)'])node('th',title,head).scope='col';
+  const body=node('tbody','',table);
+  for(const r of selected){
+   const row=node('tr','',body);
+   node('th',r.month,row).scope='row';
+   node('td',r.mean.toFixed(2),row);
+  }
+ }else{
+  for(const r of selected){
+   const bar=node('div','',chart);bar.className='bar';
+   node('span',r.month.slice(0,3),bar);
+   node('i','',bar).style.width=r.mean/scale*100+'%';
+   node('b',r.mean.toFixed(2),bar);
+  }
+ }
+ const sorted=[...selected].sort((a,b)=>a.mean-b.mean);
+ const describe=r=>r.month+' ('+r.mean.toFixed(2)+' fibers/L)';
+ $('range').textContent=sorted.length?'Lowest mean: '+describe(sorted[0])+' · Highest mean: '+describe(sorted.at(-1)):'No reported means';
 }
+$('season').onchange=$('displayMode').onchange=drawSeason;
+drawSeason();
+function drawHeadwaters(){
+ const sites=$('headView').value==='sites',factor=Number($('headUnit').value);
+ const keys=sites?['tear-2025','moss-2025']:['tear-2023','tear-2025'];
+ const box=$('headBars');
+ box.replaceChildren();
+ for(const key of keys){
+  const record=data.find(r=>r.recordKey==='new-york-'+key);
+  const mean=parseFloat(record.value);
+  const line=node('div','',box);
+  line.style.cssText='margin:10px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px';
+  node('span',record.river+' · '+record.period,line);
+  node('strong',(mean*factor).toLocaleString('en-US',{minimumFractionDigits:factor===1?2:0,maximumFractionDigits:2})+(factor===1?' particles/mL':' particles/L'),line);
+  const track=node('div','',line);
+  track.setAttribute('aria-hidden','true');
+  track.style.cssText='width:100%;background:#e4f1f2;border-radius:4px';
+  node('div','',track).style.cssText='background:#087e77;height:14px;border-radius:4px;width:'+mean/20*100+'%';
+ }
+ $('headNote').textContent=sites?'Lake Tear lies along a hiking route. Moss Pond has no established trail. The contrast alone cannot identify the source.':'The 2025 report reproduces the 2023 mean. Check sampling and processing differences before interpreting the change.';
+}
+$('headUnit').onchange=$('headView').onchange=drawHeadwaters;
+drawHeadwaters();
+$('curbRange').textContent=data.find(r=>r.recordKey==='new-york-curb').value+' · 6 samples';
 function pairs(){
  let groups=new Map();$('rows').replaceChildren();
  for(let r of data.filter(r=>r.river===$('stream').value&&r.period>='2022'&&r.period<'2027')){

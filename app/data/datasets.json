@@ -4987,5 +4987,163 @@
       "Film": 1,
       "Beads": 0
     }
+  },
+  {
+    "recordKey": "new-york-tear-2023",
+    "id": 58,
+    "state": "New York",
+    "coveragePage": "New York",
+    "river": "Lake Tear of the Clouds",
+    "site": "Adirondack headwaters of the Hudson River",
+    "period": "2023",
+    "years": [
+      "2023"
+    ],
+    "matrix": "Water",
+    "metric": "Mean concentration of suspected microplastics",
+    "value": "9.45 particles/mL",
+    "unit": "particles/mL",
+    "method": "Water sampling, filtration, staining and imaging described in the expedition report",
+    "methods": {
+      "samplingVolume": "2023 volume unverified in the follow-up report",
+      "sizeRange": "Analytical size limits unspecified",
+      "identification": "Nile Red fluorescence screening with image-based counting and sizing. Polymer identity unconfirmed.",
+      "qualityChecks": "2023 mean reproduced in the 2025 report. Check the original protocol before comparing years. Size limits and polymer identity remain uncertain."
+    },
+    "citation": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "source": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "links": [
+      [
+        "Expedition report",
+        "https://adkh2h.org/wp-content/uploads/Return-to-Lake-Tear-Expedition-Report-September-2025.pdf"
+      ],
+      [
+        "Expedition overview",
+        "https://adkh2h.org/microplastics-in-the-hudson-rivers-source-linked-to-hiker-foot-traffic/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "concentration",
+    "resultLabel": "Screening mean",
+    "evidence": "Expedition report"
+  },
+  {
+    "recordKey": "new-york-tear-2025",
+    "id": 59,
+    "state": "New York",
+    "coveragePage": "New York",
+    "river": "Lake Tear of the Clouds",
+    "site": "Adirondack headwaters of the Hudson River",
+    "period": "July 2025",
+    "years": [
+      "2025"
+    ],
+    "matrix": "Water",
+    "metric": "Mean concentration of suspected microplastics",
+    "value": "16.54 particles/mL",
+    "unit": "particles/mL",
+    "method": "Water sampling, filtration, staining and imaging described in the expedition report",
+    "methods": {
+      "samplingVolume": "Three 50 mL vials per location",
+      "sizeRange": "Analytical size limits unspecified",
+      "identification": "Nile Red fluorescence screening with image-based counting and sizing. Polymer identity unconfirmed.",
+      "qualityChecks": "The 2025 field blank measured 0.10 particles/mL. Blank correction unspecified. Size limits and polymer identity remain uncertain."
+    },
+    "citation": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "source": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "links": [
+      [
+        "Expedition report",
+        "https://adkh2h.org/wp-content/uploads/Return-to-Lake-Tear-Expedition-Report-September-2025.pdf"
+      ],
+      [
+        "Expedition overview",
+        "https://adkh2h.org/microplastics-in-the-hudson-rivers-source-linked-to-hiker-foot-traffic/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "concentration",
+    "resultLabel": "Screening mean",
+    "evidence": "Expedition report"
+  },
+  {
+    "recordKey": "new-york-moss-2025",
+    "id": 60,
+    "state": "New York",
+    "coveragePage": "New York",
+    "river": "Moss Pond",
+    "site": "Adirondack headwaters of the Hudson River",
+    "period": "July 2025",
+    "years": [
+      "2025"
+    ],
+    "matrix": "Water",
+    "metric": "Mean concentration of suspected microplastics",
+    "value": "0.73 particles/mL",
+    "unit": "particles/mL",
+    "method": "Water sampling, filtration, staining and imaging described in the expedition report",
+    "methods": {
+      "samplingVolume": "Three 50 mL vials per location",
+      "sizeRange": "Analytical size limits unspecified",
+      "identification": "Nile Red fluorescence screening with image-based counting and sizing. Polymer identity unconfirmed.",
+      "qualityChecks": "The 2025 field blank measured 0.10 particles/mL. Blank correction unspecified. Size limits and polymer identity remain uncertain."
+    },
+    "citation": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "source": "Dadey & Keyes (September 2025). Return to Lake Tear. Adirondack Hamlets to Huts, pp. 4–5, Figure 3.",
+    "links": [
+      [
+        "Expedition report",
+        "https://adkh2h.org/wp-content/uploads/Return-to-Lake-Tear-Expedition-Report-September-2025.pdf"
+      ],
+      [
+        "Expedition overview",
+        "https://adkh2h.org/microplastics-in-the-hudson-rivers-source-linked-to-hiker-foot-traffic/"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "concentration",
+    "resultLabel": "Screening mean",
+    "evidence": "Expedition report"
+  },
+  {
+    "recordKey": "new-york-curb",
+    "id": 61,
+    "state": "New York",
+    "coveragePage": "New York",
+    "river": "Hudson River",
+    "site": "CURB monitoring project, exact sampling points unspecified",
+    "period": "Sampling dates unspecified",
+    "years": [],
+    "matrix": "Water",
+    "metric": "Preliminary concentration range across six samples",
+    "value": "32–277 pieces/L",
+    "unit": "pieces/L",
+    "method": "River monitoring with Plastic Hunter deployed. Water sampling protocol unspecified.",
+    "methods": {
+      "samplingVolume": "Six samples, individual volumes unspecified",
+      "sizeRange": "Analytical size limits unspecified",
+      "identification": "Identification method unspecified",
+      "qualityChecks": "Preliminary range. Sampling dates, blanks and polymer confirmation unspecified. No removal efficiency reported."
+    },
+    "citation": "Rosenblum-Martín, M. CURB Launches New Microplastics Monitoring and Capture Project. Sarah Lawrence College.",
+    "source": "Rosenblum-Martín, M. CURB Launches New Microplastics Monitoring and Capture Project. Sarah Lawrence College.",
+    "links": [
+      [
+        "CURB project",
+        "https://www.centerfortheurbanriver.org/news-events/news/micro-plastics.html"
+      ]
+    ],
+    "latitude": null,
+    "longitude": null,
+    "coordinateSource": "",
+    "resultType": "concentration",
+    "resultLabel": "Preliminary range",
+    "evidence": "Institutional project summary"
   }
 ]
